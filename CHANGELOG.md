@@ -1,0 +1,30 @@
+# Changelog
+
+All notable changes to this project are documented in this file.
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [Unreleased]
+- Added image zoom hover on blog cards.
+- Simplified Checkout form spacing.
+
+## [4.0.0] - 2026-08-12
+
+### Added
+- 62 industry demo sites with shared component library.
+- Blog system with six post-type variants and five single layouts.
+- Portfolio system with five layout families, masonry and metro options.
+- Twenty-eight header variants and nine page-title layouts.
+- RTL stylesheet and a complete RTL demo.
+- Email templates with PHPMailer backends.
+- Revolution Slider integration with extensions and addons.
+
+### Changed
+- Rebuilt the SCSS design system as per-component partials.
+- Unified heading and body type scale across all demos.
+- Bundled vendor scripts into a single minified file.
+
+### Fixed
+- Dropdown flicker on transparent headers.
+- Off-canvas menu scroll lock on iOS.
+- Lightbox caption overflow in the gallery demos.
