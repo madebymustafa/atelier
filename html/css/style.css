@@ -19992,3 +19992,9 @@ footer .footer-navbar .nav-item:last-child a {
 .footer-demo img {
   max-height: 55px !important;
 }
+/* image zoom hover on blog cards */
+.blog-classic .card .blog-image img:hover,
+.blog-standard .card .blog-image img:hover {
+  -webkit-transform: scale(1.04);
+  transform: scale(1.04);
+}
