@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Optimized Rtl portfolio filters.
 - Added focus-visible outlines.
 - Polished Sticky footer layout.
+- Hardened Sticky footer layout.
 
 ## [4.0.0] - 2026-08-12
 
