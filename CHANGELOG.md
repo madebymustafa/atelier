@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Simplified Checkout form spacing.
 - Polished Form validation states.
 - Optimized Rtl portfolio filters.
+- Added focus-visible outlines.
+- Polished Sticky footer layout.
 
 ## [4.0.0] - 2026-08-12
 
