@@ -15,6 +15,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Added prefers-reduced-motion support.
 - Fixed Dropdown menu alignment in the header.
 - Tightened Category page headers.
+- Added card hover lift utility.
+- Polished Section title spacing.
 
 ## [4.0.0] - 2026-08-12
 
