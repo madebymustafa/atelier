@@ -20021,3 +20021,14 @@ select:focus-visible {
     scroll-behavior: auto !important;
   }
 }
+
+/* card hover lift utility */
+.card-hover-lift {
+  -webkit-transition: -webkit-transform 300ms ease, box-shadow 300ms ease;
+  transition: transform 300ms ease, box-shadow 300ms ease;
+}
+.card-hover-lift:hover {
+  -webkit-transform: translateY(-4px);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(23, 33, 61, 0.12);
+}
