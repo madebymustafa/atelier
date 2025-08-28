@@ -20032,3 +20032,20 @@ select:focus-visible {
   transform: translateY(-4px);
   box-shadow: 0 12px 28px rgba(23, 33, 61, 0.12);
 }
+
+/* print styles for blog pages */
+@media print {
+  .header,
+  .footer,
+  .sidebar,
+  .breadcrumb,
+  .back-to-top {
+    display: none !important;
+  }
+  body {
+    color: #17213d;
+  }
+  a[href]:after {
+    content: none;
+  }
+}
