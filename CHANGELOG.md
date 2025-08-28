@@ -20,6 +20,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Updated Google map embed aspect ratio.
 - Added print styles for blog pages.
 - Simplified Icon font alignment.
+- Hardened Blog grid column gaps.
 
 ## [4.0.0] - 2026-08-12
 
