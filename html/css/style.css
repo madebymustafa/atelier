@@ -20049,3 +20049,13 @@ select:focus-visible {
     content: none;
   }
 }
+
+/* selection colors */
+::selection {
+  background: #0f63e6;
+  color: #ffffff;
+}
+::-moz-selection {
+  background: #0f63e6;
+  color: #ffffff;
+}
