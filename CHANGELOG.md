@@ -25,6 +25,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Optimized Dropdown chevron rotation.
 - Added selection colors.
 - Polished Image lazy-loading attributes.
+- Cleaned up Modal close button position.
 
 ## [4.0.0] - 2026-08-12
 
