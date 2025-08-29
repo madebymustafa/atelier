@@ -23,6 +23,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Hardened Blog grid column gaps.
 - Cleaned up Countdown timer alignment.
 - Optimized Dropdown chevron rotation.
+- Added selection colors.
+- Polished Image lazy-loading attributes.
 
 ## [4.0.0] - 2026-08-12
 
