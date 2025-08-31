@@ -20059,3 +20059,18 @@ select:focus-visible {
   background: #0f63e6;
   color: #ffffff;
 }
+
+/* scrollbar styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #f4f6fa;
+}
+::-webkit-scrollbar-thumb {
+  background: #c7cdd9;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9aa3b4;
+}
