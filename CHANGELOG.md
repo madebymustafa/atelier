@@ -30,6 +30,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Refined Search result page layout.
 - Cleaned up Print stylesheet coverage.
 - Streamlined Checkout form spacing.
+- Fixed Header top bar styling.
 
 ## [4.0.0] - 2026-08-12
 
