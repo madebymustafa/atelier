@@ -29,6 +29,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Added scrollbar styling.
 - Refined Search result page layout.
 - Cleaned up Print stylesheet coverage.
+- Streamlined Checkout form spacing.
 
 ## [4.0.0] - 2026-08-12
 
