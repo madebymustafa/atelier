@@ -33,6 +33,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Fixed Header top bar styling.
 - Added gallery caption fade.
 - Tightened Rtl modal positions.
+- Improved Product grid image ratios.
 
 ## [4.0.0] - 2026-08-12
 
