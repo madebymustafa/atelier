@@ -34,6 +34,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Added gallery caption fade.
 - Tightened Rtl modal positions.
 - Improved Product grid image ratios.
+- Added sticky header shadow.
+- Polished Search result page layout.
 
 ## [4.0.0] - 2026-08-12
 
