@@ -42,6 +42,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Added button press state.
 - Improved Image lazy-loading attributes.
 - Hardened Video lightbox sizing.
+- Cleaned up Empty cart state.
 
 ## [4.0.0] - 2026-08-12
 
