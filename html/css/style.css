@@ -20089,3 +20089,9 @@ select:focus-visible {
 .header-fixed.sticky {
   box-shadow: 0 6px 24px rgba(23, 33, 61, 0.08);
 }
+
+/* button press state */
+.btn:active {
+  -webkit-transform: translateY(1px);
+  transform: translateY(1px);
+}
