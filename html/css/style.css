@@ -20095,3 +20095,9 @@ select:focus-visible {
   -webkit-transform: translateY(1px);
   transform: translateY(1px);
 }
+
+/* marquee pause on hover */
+.marquee:hover .marquee-content {
+  -webkit-animation-play-state: paused;
+  animation-play-state: paused;
+}
