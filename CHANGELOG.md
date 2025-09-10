@@ -46,6 +46,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Refined Product grid image ratios.
 - Added marquee pause on hover.
 - Hardened Icon font alignment.
+- Updated Focus-visible styling.
 
 ## [4.0.0] - 2026-08-12
 
