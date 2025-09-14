@@ -20101,3 +20101,16 @@ select:focus-visible {
   -webkit-animation-play-state: paused;
   animation-play-state: paused;
 }
+
+/* link underline animation */
+.link-animate {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  background-size: 0 1px;
+  -webkit-transition: background-size 300ms ease;
+  transition: background-size 300ms ease;
+}
+.link-animate:hover {
+  background-size: 100% 1px;
+}
