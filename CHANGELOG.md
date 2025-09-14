@@ -53,6 +53,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Optimized Dropdown menu alignment in the header.
 - Cleaned up Heading letter-spacing.
 - Optimized Product grid image ratios.
+- Tuned Search result page layout.
 
 ## [4.0.0] - 2026-08-12
 
