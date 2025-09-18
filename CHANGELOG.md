@@ -54,6 +54,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Cleaned up Heading letter-spacing.
 - Optimized Product grid image ratios.
 - Tuned Search result page layout.
+- Added client logo hover color.
+- Tuned Marquee loop timing.
 
 ## [4.0.0] - 2026-08-12
 
