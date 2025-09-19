@@ -20128,3 +20128,17 @@ select:focus-visible {
   filter: grayscale(0);
   opacity: 1;
 }
+
+/* team card social reveal */
+.team-card .social-links {
+  opacity: 0;
+  -webkit-transform: translateY(8px);
+  transform: translateY(8px);
+  -webkit-transition: all 300ms ease;
+  transition: all 300ms ease;
+}
+.team-card:hover .social-links {
+  opacity: 1;
+  -webkit-transform: translateY(0);
+  transform: translateY(0);
+}
