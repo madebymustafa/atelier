@@ -20142,3 +20142,10 @@ select:focus-visible {
   -webkit-transform: translateY(0);
   transform: translateY(0);
 }
+
+/* popular pricing scale */
+.pricing-table.popular {
+  -webkit-transform: scale(1.03);
+  transform: scale(1.03);
+  box-shadow: 0 16px 40px rgba(23, 33, 61, 0.14);
+}
