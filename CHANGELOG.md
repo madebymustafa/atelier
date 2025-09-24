@@ -60,6 +60,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Added team card social reveal.
 - Refined Checkout form spacing.
 - Fixed Breadcrumb separators.
+- Added popular pricing scale.
+- Tightened Testimonial card paddings.
 
 ## [4.0.0] - 2026-08-12
 
