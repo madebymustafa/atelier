@@ -65,6 +65,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Optimized Testimonial card paddings.
 - Tuned Nav link active states.
 - Polished Video lightbox sizing.
+- Added accordion icon rotation.
+- Updated Back-to-top button position.
 
 ## [4.0.0] - 2026-08-12
 
