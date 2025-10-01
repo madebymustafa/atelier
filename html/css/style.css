@@ -20155,3 +20155,9 @@ select:focus-visible {
   -webkit-transform: rotate(180deg);
   transform: rotate(180deg);
 }
+
+/* tab active underline */
+.tab-style-underline .nav-link.active {
+  border-bottom: 2px solid #0f63e6;
+  color: #0f63e6;
+}
