@@ -70,6 +70,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Polished Pagination hover states.
 - Optimized Icon font alignment.
 - Refined Body line-height.
+- Added tab active underline.
+- Updated Cart table responsiveness.
 
 ## [4.0.0] - 2026-08-12
 
