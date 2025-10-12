@@ -20168,3 +20168,9 @@ select:focus-visible {
   border-color: #0f63e6;
   color: #ffffff;
 }
+
+/* countdown digit styling */
+.countdown .countdown-digit {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+}
