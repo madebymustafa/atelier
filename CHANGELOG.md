@@ -85,6 +85,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Cleaned up Pagination hover states.
 - Added testimonial card border.
 - Improved Tab indicator alignment.
+- Updated Checkout form spacing.
 
 ## [4.0.0] - 2026-08-12
 
