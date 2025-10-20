@@ -90,6 +90,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Hardened Form validation states.
 - Added preloader polish.
 - Improved Dropdown chevron rotation.
+- Tuned Dropdown menu alignment in the header.
 
 ## [4.0.0] - 2026-08-12
 
