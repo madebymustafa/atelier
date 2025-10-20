@@ -20180,3 +20180,12 @@ select:focus-visible {
   border: 1px solid rgba(23, 33, 61, 0.08);
   border-radius: 8px;
 }
+
+/* preloader polish */
+.preloader {
+  background: #ffffff;
+}
+.preloader .loader-content {
+  -webkit-animation: fade-in 400ms ease;
+  animation: fade-in 400ms ease;
+}
