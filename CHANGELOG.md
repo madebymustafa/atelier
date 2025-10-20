@@ -88,6 +88,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Updated Checkout form spacing.
 - Streamlined Dark header dropdown contrast.
 - Hardened Form validation states.
+- Added preloader polish.
+- Improved Dropdown chevron rotation.
 
 ## [4.0.0] - 2026-08-12
 
