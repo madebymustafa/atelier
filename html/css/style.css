@@ -20189,3 +20189,10 @@ select:focus-visible {
   -webkit-animation: fade-in 400ms ease;
   animation: fade-in 400ms ease;
 }
+
+/* back to top hover */
+.back-to-top:hover {
+  -webkit-transform: translateY(-3px);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(15, 99, 230, 0.35);
+}
