@@ -91,6 +91,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Added preloader polish.
 - Improved Dropdown chevron rotation.
 - Tuned Dropdown menu alignment in the header.
+- Added back to top hover.
+- Tightened Rtl form paddings.
 
 ## [4.0.0] - 2026-08-12
 
