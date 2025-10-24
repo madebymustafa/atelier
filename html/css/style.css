@@ -20196,3 +20196,12 @@ select:focus-visible {
   transform: translateY(-3px);
   box-shadow: 0 8px 20px rgba(15, 99, 230, 0.35);
 }
+
+/* table responsive wrapper */
+.table-responsive-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.table-responsive-wrap table {
+  min-width: 640px;
+}
