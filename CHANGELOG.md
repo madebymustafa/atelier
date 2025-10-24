@@ -95,6 +95,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Tightened Rtl form paddings.
 - Tuned Responsive type scale.
 - Optimized Single product gallery.
+- Added table responsive wrapper.
+- Cleaned up Social icon hover states.
 
 ## [4.0.0] - 2026-08-12
 
