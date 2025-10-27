@@ -98,6 +98,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Added table responsive wrapper.
 - Cleaned up Social icon hover states.
 - Streamlined Video lightbox sizing.
+- Added form focus ring.
+- Polished Marquee loop timing.
 
 ## [4.0.0] - 2026-08-12
 
