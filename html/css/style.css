@@ -20205,3 +20205,11 @@ select:focus-visible {
 .table-responsive-wrap table {
   min-width: 640px;
 }
+
+/* form focus ring */
+.contact-form input:focus,
+.contact-form textarea:focus,
+.contact-form select:focus {
+  border-color: #0f63e6;
+  box-shadow: 0 0 0 3px rgba(15, 99, 230, 0.15);
+}
