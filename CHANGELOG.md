@@ -100,6 +100,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Streamlined Video lightbox sizing.
 - Added form focus ring.
 - Polished Marquee loop timing.
+- Tuned Wishlist icon alignment.
 
 ## [4.0.0] - 2026-08-12
 
