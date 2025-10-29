@@ -20213,3 +20213,15 @@ select:focus-visible {
   border-color: #0f63e6;
   box-shadow: 0 0 0 3px rgba(15, 99, 230, 0.15);
 }
+
+/* modal fade polish */
+.modal.fade .modal-dialog {
+  -webkit-transform: scale(0.96);
+  transform: scale(0.96);
+  -webkit-transition: -webkit-transform 300ms ease;
+  transition: transform 300ms ease;
+}
+.modal.show .modal-dialog {
+  -webkit-transform: scale(1);
+  transform: scale(1);
+}
