@@ -105,6 +105,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Optimized Dark header dropdown contrast.
 - Added modal fade polish.
 - Streamlined Preloader animation timing.
+- Updated Form validation states.
 
 ## [4.0.0] - 2026-08-12
 
