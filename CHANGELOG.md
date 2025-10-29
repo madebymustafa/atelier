@@ -103,6 +103,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Tuned Wishlist icon alignment.
 - Tightened Checkout form spacing.
 - Optimized Dark header dropdown contrast.
+- Added modal fade polish.
+- Streamlined Preloader animation timing.
 
 ## [4.0.0] - 2026-08-12
 
