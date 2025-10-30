@@ -20225,3 +20225,11 @@ select:focus-visible {
   -webkit-transform: scale(1);
   transform: scale(1);
 }
+
+/* breadcrumb spacing */
+.breadcrumb li + li {
+  padding-left: 0.5rem;
+}
+.breadcrumb li + li:before {
+  margin-right: 0.5rem;
+}
