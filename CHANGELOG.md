@@ -110,6 +110,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Added breadcrumb spacing.
 - Polished Preloader animation timing.
 - Tightened Body line-height.
+- Added section divider polish.
+- Simplified Dropdown chevron rotation.
 
 ## [4.0.0] - 2026-08-12
 
