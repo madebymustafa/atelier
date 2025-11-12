@@ -20240,3 +20240,9 @@ select:focus-visible {
   border-top: 1px solid rgba(23, 33, 61, 0.08);
   margin: 0;
 }
+
+/* hero caption gradient */
+.hero-caption {
+  background: -webkit-linear-gradient(bottom, rgba(23, 33, 61, 0.55), transparent);
+  background: linear-gradient(to top, rgba(23, 33, 61, 0.55), transparent);
+}
