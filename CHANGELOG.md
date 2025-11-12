@@ -115,6 +115,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Simplified Social icon hover states.
 - Added hero caption gradient.
 - Hardened Carousel navigation dots.
+- Updated Single product gallery.
 
 ## [4.0.0] - 2026-08-12
 
