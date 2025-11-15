@@ -20246,3 +20246,11 @@ select:focus-visible {
   background: -webkit-linear-gradient(bottom, rgba(23, 33, 61, 0.55), transparent);
   background: linear-gradient(to top, rgba(23, 33, 61, 0.55), transparent);
 }
+
+/* mobile nav backdrop */
+.mobile-menu-open .mobile-menu-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(23, 33, 61, 0.45);
+  z-index: 998;
+}
