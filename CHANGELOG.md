@@ -120,6 +120,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Polished Transparent header readability.
 - Fixed Carousel navigation dots.
 - Improved Header top bar styling.
+- Updated Team card image cropping.
 
 ## [4.0.0] - 2026-08-12
 
