@@ -123,6 +123,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Updated Team card image cropping.
 - Added smooth scroll offset.
 - Hardened Testimonial card paddings.
+- Updated Rtl modal positions.
 
 ## [4.0.0] - 2026-08-12
 
