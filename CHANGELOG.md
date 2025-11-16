@@ -121,6 +121,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Fixed Carousel navigation dots.
 - Improved Header top bar styling.
 - Updated Team card image cropping.
+- Added smooth scroll offset.
+- Hardened Testimonial card paddings.
 
 ## [4.0.0] - 2026-08-12
 
