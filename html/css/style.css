@@ -20254,3 +20254,8 @@ select:focus-visible {
   background: rgba(23, 33, 61, 0.45);
   z-index: 998;
 }
+
+/* smooth scroll offset */
+html {
+  scroll-padding-top: 90px;
+}
