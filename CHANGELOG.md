@@ -126,6 +126,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Updated Rtl modal positions.
 - Added rtl form focus styles.
 - Improved Rtl form paddings.
+- Fixed Portfolio filter bar layout.
 
 ## [4.0.0] - 2026-08-12
 
