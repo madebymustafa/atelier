@@ -20259,3 +20259,10 @@ select:focus-visible {
 html {
   scroll-padding-top: 90px;
 }
+
+/* rtl form focus styles */
+.rtl .contact-form input:focus,
+.rtl .contact-form textarea:focus {
+  border-color: #0f63e6;
+  box-shadow: 0 0 0 3px rgba(15, 99, 230, 0.15);
+}
