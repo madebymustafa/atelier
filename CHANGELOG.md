@@ -129,6 +129,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Fixed Portfolio filter bar layout.
 - Added rtl breadcrumb direction.
 - Refined Print stylesheet coverage.
+- Cleaned up Sidebar widget spacing.
 
 ## [4.0.0] - 2026-08-12
 
