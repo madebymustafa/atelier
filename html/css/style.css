@@ -20266,3 +20266,8 @@ html {
   border-color: #0f63e6;
   box-shadow: 0 0 0 3px rgba(15, 99, 230, 0.15);
 }
+
+/* rtl breadcrumb direction */
+.rtl .breadcrumb {
+  direction: rtl;
+}
