@@ -132,6 +132,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Cleaned up Sidebar widget spacing.
 - Added rtl marquee direction.
 - Tuned Heading letter-spacing.
+- Fixed Page title typography scale.
 
 ## [4.0.0] - 2026-08-12
 
