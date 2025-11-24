@@ -20271,3 +20271,8 @@ html {
 .rtl .breadcrumb {
   direction: rtl;
 }
+
+/* rtl marquee direction */
+.rtl .marquee-content {
+  direction: rtl;
+}
