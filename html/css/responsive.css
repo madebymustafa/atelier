@@ -21748,3 +21748,9 @@
     padding-right: 0.8rem;
   }
 }
+/* tablet section spacing */
+@media (max-width: 991.98px) {
+  .section {
+    padding: 60px 0;
+  }
+}
