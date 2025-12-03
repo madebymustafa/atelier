@@ -138,6 +138,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Added tablet section spacing.
 - Streamlined Wishlist icon alignment.
 - Tightened Client logo contrast.
+- Streamlined Scrollbar styling.
 
 ## [4.0.0] - 2026-08-12
 
