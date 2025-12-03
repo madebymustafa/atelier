@@ -135,6 +135,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Fixed Page title typography scale.
 - Refined Portfolio caption overlays.
 - Updated Body line-height.
+- Added tablet section spacing.
+- Streamlined Wishlist icon alignment.
 
 ## [4.0.0] - 2026-08-12
 
