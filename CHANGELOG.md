@@ -139,6 +139,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Streamlined Wishlist icon alignment.
 - Tightened Client logo contrast.
 - Streamlined Scrollbar styling.
+- Added mobile section spacing.
+- Fixed Rtl blog alignment.
 
 ## [4.0.0] - 2026-08-12
 
