@@ -141,6 +141,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Streamlined Scrollbar styling.
 - Added mobile section spacing.
 - Fixed Rtl blog alignment.
+- Polished Rtl modal positions.
 
 ## [4.0.0] - 2026-08-12
 
