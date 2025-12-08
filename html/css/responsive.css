@@ -21754,3 +21754,10 @@
     padding: 60px 0;
   }
 }
+
+/* mobile section spacing */
+@media (max-width: 575.98px) {
+  .section {
+    padding: 44px 0;
+  }
+}
