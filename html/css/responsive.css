@@ -21761,3 +21761,10 @@
     padding: 44px 0;
   }
 }
+
+/* mobile title scale */
+@media (max-width: 575.98px) {
+  .titlebar .titlebar-title {
+    font-size: 2.4rem;
+  }
+}
