@@ -150,6 +150,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Streamlined Back-to-top button position.
 - Improved Team card image cropping.
 - Cleaned up Portfolio caption overlays.
+- Tightened Button loading states.
 
 ## [4.0.0] - 2026-08-12
 
