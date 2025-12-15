@@ -149,6 +149,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Added docs/setup.md.
 - Streamlined Back-to-top button position.
 - Improved Team card image cropping.
+- Cleaned up Portfolio caption overlays.
 
 ## [4.0.0] - 2026-08-12
 
