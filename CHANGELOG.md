@@ -153,6 +153,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Tightened Button loading states.
 - Added docs/customization.md.
 - Tuned Empty cart state.
+- Fixed Footer widget spacing.
 
 ## [4.0.0] - 2026-08-12
 
