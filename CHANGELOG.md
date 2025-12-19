@@ -154,6 +154,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Added docs/customization.md.
 - Tuned Empty cart state.
 - Fixed Footer widget spacing.
+- Cleaned up Focus-visible styling.
 
 ## [4.0.0] - 2026-08-12
 
