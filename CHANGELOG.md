@@ -151,6 +151,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Improved Team card image cropping.
 - Cleaned up Portfolio caption overlays.
 - Tightened Button loading states.
+- Added docs/customization.md.
+- Tuned Empty cart state.
 
 ## [4.0.0] - 2026-08-12
 
