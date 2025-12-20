@@ -156,6 +156,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Fixed Footer widget spacing.
 - Cleaned up Focus-visible styling.
 - Optimized Portfolio filter bar layout.
+- Added docs/structure.md.
+- Polished Dropdown menu alignment in the header.
 
 ## [4.0.0] - 2026-08-12
 
