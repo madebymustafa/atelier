@@ -161,6 +161,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Tightened Video lightbox sizing.
 - Fixed Gallery lightbox captions.
 - Simplified Gallery lightbox captions.
+- Added docs/components.md.
+- Updated Page title typography scale.
 
 ## [4.0.0] - 2026-08-12
 
