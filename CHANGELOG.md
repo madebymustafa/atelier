@@ -164,6 +164,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Added docs/components.md.
 - Updated Page title typography scale.
 - Simplified Search result page layout.
+- Added docs/demos.md.
+- Fixed 404 page illustration.
 
 ## [4.0.0] - 2026-08-12
 
