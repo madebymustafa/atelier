@@ -170,6 +170,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Fixed Focus-visible styling.
 - Added docs/deploy.md.
 - Hardened Nav link active states.
+- Hardened Client logo contrast.
 
 ## [4.0.0] - 2026-08-12
 
