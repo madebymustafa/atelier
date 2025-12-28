@@ -171,6 +171,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Added docs/deploy.md.
 - Hardened Nav link active states.
 - Hardened Client logo contrast.
+- Polished Responsive type scale.
 
 ## [4.0.0] - 2026-08-12
 
