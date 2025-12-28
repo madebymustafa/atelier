@@ -176,6 +176,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Added docs/performance.md.
 - Streamlined Footer widget spacing.
 - Simplified Video lightbox sizing.
+- Fixed Image lazy-loading attributes.
 
 ## [4.0.0] - 2026-08-12
 
