@@ -168,6 +168,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Fixed 404 page illustration.
 - Improved Marquee loop timing.
 - Fixed Focus-visible styling.
+- Added docs/deploy.md.
+- Hardened Nav link active states.
 
 ## [4.0.0] - 2026-08-12
 
