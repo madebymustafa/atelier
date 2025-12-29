@@ -173,6 +173,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Hardened Client logo contrast.
 - Polished Responsive type scale.
 - Optimized Section title spacing.
+- Added docs/performance.md.
+- Streamlined Footer widget spacing.
 
 ## [4.0.0] - 2026-08-12
 
