@@ -178,6 +178,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Simplified Video lightbox sizing.
 - Fixed Image lazy-loading attributes.
 - Tightened Header top bar styling.
+- Added docs/accessibility.md.
+- Polished Scrollbar styling.
 
 ## [4.0.0] - 2026-08-12
 
