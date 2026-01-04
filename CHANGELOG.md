@@ -188,6 +188,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Polished Checkout form spacing.
 - Added docs/content.md.
 - Refined Shop filter sidebar.
+- Updated Transparent header readability.
 
 ## [4.0.0] - 2026-08-12
 
