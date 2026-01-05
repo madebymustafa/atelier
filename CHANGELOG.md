@@ -193,6 +193,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Added docs/forms.md.
 - Refined Breadcrumb separators.
 - Tightened Back-to-top button position.
+- Tuned Rtl form paddings.
 
 ## [4.0.0] - 2026-08-12
 
