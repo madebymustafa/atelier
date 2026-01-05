@@ -190,6 +190,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Refined Shop filter sidebar.
 - Updated Transparent header readability.
 - Hardened Sticky header offset on iOS.
+- Added docs/forms.md.
+- Refined Breadcrumb separators.
 
 ## [4.0.0] - 2026-08-12
 
