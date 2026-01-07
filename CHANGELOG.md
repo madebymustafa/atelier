@@ -194,6 +194,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Refined Breadcrumb separators.
 - Tightened Back-to-top button position.
 - Tuned Rtl form paddings.
+- Added robots.txt.
+- Tuned Body line-height.
 
 ## [4.0.0] - 2026-08-12
 
