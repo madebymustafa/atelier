@@ -199,6 +199,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Simplified Breadcrumb separators.
 - Added humans.txt.
 - Updated Dark header dropdown contrast.
+- Tightened Empty cart state.
 
 ## [4.0.0] - 2026-08-12
 
