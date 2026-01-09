@@ -1,0 +1,9 @@
+/* TEAM */
+Mustafa — design and development
+
+/* SITE */
+Standard: HTML5, SCSS, JavaScript
+Components: Bootstrap 5, Swiper, GSAP, Isotope
+
+/* LOCATION */
+Karachi, Pakistan
