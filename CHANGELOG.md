@@ -197,6 +197,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Added robots.txt.
 - Tuned Body line-height.
 - Simplified Breadcrumb separators.
+- Added humans.txt.
+- Updated Dark header dropdown contrast.
 
 ## [4.0.0] - 2026-08-12
 
