@@ -203,6 +203,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Streamlined Accordion icon placement.
 - Refined Rtl blog alignment.
 - Fixed Testimonial card paddings.
+- Hardened Email template table layout.
 
 ## [4.0.0] - 2026-08-12
 
