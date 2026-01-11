@@ -208,6 +208,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Refined Single product gallery.
 - Streamlined Team card image cropping.
 - Tuned Modal close button position.
+- Hardened Body line-height.
 
 ## [4.0.0] - 2026-08-12
 
