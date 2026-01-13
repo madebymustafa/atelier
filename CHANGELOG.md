@@ -211,6 +211,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Hardened Body line-height.
 - Streamlined Button loading states.
 - Tuned Cart table responsiveness.
+- Cleaned up Rtl modal positions.
 
 ## [4.0.0] - 2026-08-12
 
