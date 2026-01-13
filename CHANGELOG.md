@@ -209,6 +209,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Streamlined Team card image cropping.
 - Tuned Modal close button position.
 - Hardened Body line-height.
+- Streamlined Button loading states.
 
 ## [4.0.0] - 2026-08-12
 
