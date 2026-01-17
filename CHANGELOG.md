@@ -212,6 +212,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Streamlined Button loading states.
 - Tuned Cart table responsiveness.
 - Cleaned up Rtl modal positions.
+- Tightened Marquee loop timing.
 
 ## [4.0.0] - 2026-08-12
 
