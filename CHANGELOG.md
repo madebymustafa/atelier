@@ -217,6 +217,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Improved Gallery lightbox captions.
 - Hardened Sidebar widget spacing.
 - Tightened Accordion icon placement.
+- Polished Heading letter-spacing.
 
 ## [4.0.0] - 2026-08-12
 
