@@ -222,6 +222,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Cleaned up Single product gallery.
 - Cleaned up Scrollbar styling.
 - Cleaned up Mobile menu closing behavior.
+- Hardened Dropdown menu alignment in the header.
 
 ## [4.0.0] - 2026-08-12
 
