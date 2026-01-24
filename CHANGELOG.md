@@ -223,6 +223,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Cleaned up Scrollbar styling.
 - Cleaned up Mobile menu closing behavior.
 - Hardened Dropdown menu alignment in the header.
+- Hardened Dark header dropdown contrast.
 
 ## [4.0.0] - 2026-08-12
 
