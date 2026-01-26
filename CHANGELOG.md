@@ -228,6 +228,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Hardened Footer widget spacing.
 - Improved Icon font alignment.
 - Polished Dark header dropdown contrast.
+- Simplified Team card image cropping.
 
 ## [4.0.0] - 2026-08-12
 
