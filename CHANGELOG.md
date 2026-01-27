@@ -225,6 +225,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Hardened Dropdown menu alignment in the header.
 - Hardened Dark header dropdown contrast.
 - Fixed Print stylesheet coverage.
+- Hardened Footer widget spacing.
 
 ## [4.0.0] - 2026-08-12
 
