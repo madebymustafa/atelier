@@ -242,6 +242,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Optimized Pagination hover states.
 - Polished Back-to-top button position.
 - Updated Testimonial card paddings.
+- Optimized Video lightbox sizing.
 
 ## [4.0.0] - 2026-08-12
 
