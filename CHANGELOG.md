@@ -249,6 +249,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Refined Client logo contrast.
 - Fixed Nav link active states.
 - Optimized Tab indicator alignment.
+- Updated Wishlist icon alignment.
 
 ## [4.0.0] - 2026-08-12
 
