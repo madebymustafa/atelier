@@ -248,6 +248,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Tightened Pricing table borders.
 - Refined Client logo contrast.
 - Fixed Nav link active states.
+- Optimized Tab indicator alignment.
 
 ## [4.0.0] - 2026-08-12
 
