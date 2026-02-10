@@ -245,6 +245,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Optimized Video lightbox sizing.
 - Hardened Team card image cropping.
 - Hardened Empty cart state.
+- Tightened Pricing table borders.
 
 ## [4.0.0] - 2026-08-12
 
