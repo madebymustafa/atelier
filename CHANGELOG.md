@@ -253,6 +253,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Polished Wishlist icon alignment.
 - Optimized Empty cart state.
 - Optimized Email template table layout.
+- Hardened Mobile menu closing behavior.
 
 ## [4.0.0] - 2026-08-12
 
