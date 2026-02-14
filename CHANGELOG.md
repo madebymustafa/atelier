@@ -258,6 +258,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Refined Sticky footer layout.
 - Optimized Page title typography scale.
 - Streamlined Pricing table borders.
+- Cleaned up Gallery lightbox captions.
 
 ## [4.0.0] - 2026-08-12
 
