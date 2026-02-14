@@ -255,6 +255,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Optimized Email template table layout.
 - Hardened Mobile menu closing behavior.
 - Simplified Portfolio filter bar layout.
+- Refined Sticky footer layout.
 
 ## [4.0.0] - 2026-08-12
 
