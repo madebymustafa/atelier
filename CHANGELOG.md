@@ -257,6 +257,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Simplified Portfolio filter bar layout.
 - Refined Sticky footer layout.
 - Optimized Page title typography scale.
+- Streamlined Pricing table borders.
 
 ## [4.0.0] - 2026-08-12
 
