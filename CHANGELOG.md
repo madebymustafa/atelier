@@ -261,6 +261,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Cleaned up Gallery lightbox captions.
 - Cleaned up Dropdown chevron rotation.
 - Fixed Video lightbox sizing.
+- Simplified Wishlist icon alignment.
 
 ## [4.0.0] - 2026-08-12
 
