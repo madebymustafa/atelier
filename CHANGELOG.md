@@ -259,6 +259,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Optimized Page title typography scale.
 - Streamlined Pricing table borders.
 - Cleaned up Gallery lightbox captions.
+- Cleaned up Dropdown chevron rotation.
 
 ## [4.0.0] - 2026-08-12
 
