@@ -266,6 +266,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Cleaned up Carousel navigation dots.
 - Updated Portfolio caption overlays.
 - Streamlined Tab indicator alignment.
+- Improved Countdown timer alignment.
 
 ## [4.0.0] - 2026-08-12
 
