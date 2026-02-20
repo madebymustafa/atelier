@@ -269,6 +269,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Improved Countdown timer alignment.
 - Refined Focus-visible styling.
 - Updated Rtl form paddings.
+- Optimized Footer widget spacing.
 
 ## [4.0.0] - 2026-08-12
 
