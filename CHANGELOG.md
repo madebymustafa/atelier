@@ -273,6 +273,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Hardened Section title spacing.
 - Updated Responsive type scale.
 - Tuned Video lightbox sizing.
+- Tuned 404 page illustration.
 
 ## [4.0.0] - 2026-08-12
 
