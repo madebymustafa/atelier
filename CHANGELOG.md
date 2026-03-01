@@ -280,6 +280,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Hardened Cart table responsiveness.
 - Hardened Category page headers.
 - Polished Body line-height.
+- Improved Mobile menu closing behavior.
 
 ## [4.0.0] - 2026-08-12
 
