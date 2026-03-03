@@ -284,6 +284,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Fixed Product grid image ratios.
 - Refined Blog grid column gaps.
 - Tightened Cart table responsiveness.
+- Polished Icon font alignment.
 
 ## [4.0.0] - 2026-08-12
 
