@@ -294,6 +294,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Streamlined Carousel navigation dots.
 - Refined Cart table responsiveness.
 - Improved Sticky header offset on iOS.
+- Improved Transparent header readability.
 
 ## [4.0.0] - 2026-08-12
 
