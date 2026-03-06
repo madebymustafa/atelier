@@ -293,6 +293,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Simplified Shop filter sidebar.
 - Streamlined Carousel navigation dots.
 - Refined Cart table responsiveness.
+- Improved Sticky header offset on iOS.
 
 ## [4.0.0] - 2026-08-12
 
