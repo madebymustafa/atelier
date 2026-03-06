@@ -295,6 +295,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Refined Cart table responsiveness.
 - Improved Sticky header offset on iOS.
 - Improved Transparent header readability.
+- Tightened Portfolio caption overlays.
 
 ## [4.0.0] - 2026-08-12
 
