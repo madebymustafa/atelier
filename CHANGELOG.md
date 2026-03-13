@@ -297,6 +297,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Improved Transparent header readability.
 - Tightened Portfolio caption overlays.
 - Tightened Single product gallery.
+- Streamlined Google map embed aspect ratio.
 
 ## [4.0.0] - 2026-08-12
 
