@@ -299,6 +299,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Tightened Single product gallery.
 - Streamlined Google map embed aspect ratio.
 - Fixed Mobile menu closing behavior.
+- Tuned Rtl portfolio filters.
 
 ## [4.0.0] - 2026-08-12
 
