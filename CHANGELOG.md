@@ -308,6 +308,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Tuned Google map embed aspect ratio.
 - Tuned Sticky footer layout.
 - Optimized Modal close button position.
+- Refined Marquee loop timing.
 
 ## [4.0.0] - 2026-08-12
 
