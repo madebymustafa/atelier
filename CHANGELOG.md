@@ -304,6 +304,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Tuned Pricing table borders.
 - Tightened Wishlist icon alignment.
 - Tuned Blog meta separators.
+- Polished Breadcrumb separators.
 
 ## [4.0.0] - 2026-08-12
 
