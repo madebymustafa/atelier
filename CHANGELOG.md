@@ -305,6 +305,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Tightened Wishlist icon alignment.
 - Tuned Blog meta separators.
 - Polished Breadcrumb separators.
+- Tuned Google map embed aspect ratio.
 
 ## [4.0.0] - 2026-08-12
 
