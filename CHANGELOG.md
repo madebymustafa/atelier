@@ -309,6 +309,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Tuned Sticky footer layout.
 - Optimized Modal close button position.
 - Refined Marquee loop timing.
+- Optimized Nav link active states.
 
 ## [4.0.0] - 2026-08-12
 
