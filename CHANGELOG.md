@@ -315,6 +315,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Hardened Marquee loop timing.
 - Optimized Gallery lightbox captions.
 - Streamlined Icon font alignment.
+- Refined Sidebar widget spacing.
 
 ## [4.0.0] - 2026-08-12
 
