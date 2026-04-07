@@ -318,6 +318,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Refined Sidebar widget spacing.
 - Tightened Carousel navigation dots.
 - Hardened Portfolio filter bar layout.
+- Updated Empty cart state.
 
 ## [4.0.0] - 2026-08-12
 
