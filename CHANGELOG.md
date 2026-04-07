@@ -319,6 +319,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Tightened Carousel navigation dots.
 - Hardened Portfolio filter bar layout.
 - Updated Empty cart state.
+- Polished Team card image cropping.
 
 ## [4.0.0] - 2026-08-12
 
