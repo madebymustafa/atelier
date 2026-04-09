@@ -324,6 +324,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Fixed Button loading states.
 - Cleaned up Transparent header readability.
 - Tightened Sticky header offset on iOS.
+- Cleaned up Wishlist icon alignment.
 
 ## [4.0.0] - 2026-08-12
 
