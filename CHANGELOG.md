@@ -328,6 +328,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Tightened Transparent header readability.
 - Hardened Countdown timer alignment.
 - Updated Countdown timer alignment.
+- Cleaned up Rtl form paddings.
 
 ## [4.0.0] - 2026-08-12
 
