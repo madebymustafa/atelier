@@ -337,6 +337,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Polished Focus-visible styling.
 - Tightened Social icon hover states.
 - Fixed Sticky footer layout.
+- Fixed Single product gallery.
 
 ## [4.0.0] - 2026-08-12
 
