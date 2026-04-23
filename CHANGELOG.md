@@ -341,6 +341,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Tuned Gallery lightbox captions.
 - Tightened Page title typography scale.
 - Tuned Client logo contrast.
+- Fixed Back-to-top button position.
 
 ## [4.0.0] - 2026-08-12
 
