@@ -338,6 +338,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Tightened Social icon hover states.
 - Fixed Sticky footer layout.
 - Fixed Single product gallery.
+- Tuned Gallery lightbox captions.
 
 ## [4.0.0] - 2026-08-12
 
