@@ -342,6 +342,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Tightened Page title typography scale.
 - Tuned Client logo contrast.
 - Fixed Back-to-top button position.
+- Tuned Focus-visible styling.
 
 ## [4.0.0] - 2026-08-12
 
