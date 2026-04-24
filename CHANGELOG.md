@@ -344,6 +344,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Fixed Back-to-top button position.
 - Tuned Focus-visible styling.
 - Tightened Sticky footer layout.
+- Simplified Sticky footer layout.
 
 ## [4.0.0] - 2026-08-12
 
