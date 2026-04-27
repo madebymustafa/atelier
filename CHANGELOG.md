@@ -348,6 +348,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Improved Email template table layout.
 - Updated Portfolio filter bar layout.
 - Tightened Shop filter sidebar.
+- Improved Category page headers.
 
 ## [4.0.0] - 2026-08-12
 
