@@ -355,6 +355,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Streamlined Rtl form paddings.
 - Tuned Social icon hover states.
 - Simplified Client logo contrast.
+- Improved Single product gallery.
 
 ## [4.0.0] - 2026-08-12
 
