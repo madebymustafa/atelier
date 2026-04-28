@@ -353,6 +353,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Simplified 404 page illustration.
 - Streamlined Transparent header readability.
 - Streamlined Rtl form paddings.
+- Tuned Social icon hover states.
 
 ## [4.0.0] - 2026-08-12
 
