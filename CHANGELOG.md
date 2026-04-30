@@ -359,6 +359,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Streamlined Shop filter sidebar.
 - Fixed Transparent header readability.
 - Polished Mobile menu closing behavior.
+- Hardened Gallery lightbox captions.
 
 ## [4.0.0] - 2026-08-12
 
