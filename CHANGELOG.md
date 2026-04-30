@@ -365,6 +365,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Optimized Form validation states.
 - Refined Page title typography scale.
 - Optimized Blog grid column gaps.
+- Improved Testimonial card paddings.
 
 ## [4.0.0] - 2026-08-12
 
