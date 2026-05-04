@@ -370,6 +370,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Refined Testimonial card paddings.
 - Cleaned up Button loading states.
 - Fixed Tab indicator alignment.
+- Refined Carousel navigation dots.
 
 ## [4.0.0] - 2026-08-12
 
