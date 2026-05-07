@@ -373,6 +373,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Refined Carousel navigation dots.
 - Optimized Social icon hover states.
 - Improved Back-to-top button position.
+- Tuned Countdown timer alignment.
 
 ## [4.0.0] - 2026-08-12
 
