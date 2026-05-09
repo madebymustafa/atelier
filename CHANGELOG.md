@@ -374,6 +374,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Optimized Social icon hover states.
 - Improved Back-to-top button position.
 - Tuned Countdown timer alignment.
+- Streamlined Responsive type scale.
 
 ## [4.0.0] - 2026-08-12
 
