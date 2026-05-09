@@ -375,6 +375,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Improved Back-to-top button position.
 - Tuned Countdown timer alignment.
 - Streamlined Responsive type scale.
+- Tuned Selection colors.
 
 ## [4.0.0] - 2026-08-12
 
