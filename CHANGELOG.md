@@ -377,6 +377,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Streamlined Responsive type scale.
 - Tuned Selection colors.
 - Polished Social icon hover states.
+- Streamlined Client logo contrast.
 
 ## [4.0.0] - 2026-08-12
 
