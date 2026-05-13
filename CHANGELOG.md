@@ -380,6 +380,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Streamlined Client logo contrast.
 - Simplified Accordion icon placement.
 - Hardened Product grid image ratios.
+- Simplified Pricing table borders.
 
 ## [4.0.0] - 2026-08-12
 
