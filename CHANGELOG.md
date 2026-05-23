@@ -383,6 +383,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Simplified Pricing table borders.
 - Refined Pagination hover states.
 - Optimized Cart table responsiveness.
+- Tuned Single product gallery.
 
 ## [4.0.0] - 2026-08-12
 
