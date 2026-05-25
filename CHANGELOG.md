@@ -391,6 +391,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Simplified Button loading states.
 - Tuned Portfolio caption overlays.
 - Cleaned up Accordion icon placement.
+- Streamlined Sticky footer layout.
 
 ## [4.0.0] - 2026-08-12
 
