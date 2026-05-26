@@ -394,6 +394,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Streamlined Sticky footer layout.
 - Improved Focus-visible styling.
 - Fixed Checkout form spacing.
+- Cleaned up Pricing table borders.
 
 ## [4.0.0] - 2026-08-12
 
