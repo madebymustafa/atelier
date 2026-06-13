@@ -401,6 +401,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Streamlined Header top bar styling.
 - Fixed Responsive type scale.
 - Improved Dark header dropdown contrast.
+- Polished 404 page illustration.
 
 ## [4.0.0] - 2026-08-12
 
