@@ -403,6 +403,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Improved Dark header dropdown contrast.
 - Polished 404 page illustration.
 - Streamlined Sticky header offset on iOS.
+- Cleaned up Responsive type scale.
 
 ## [4.0.0] - 2026-08-12
 
