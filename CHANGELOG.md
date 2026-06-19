@@ -407,6 +407,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Updated Header top bar styling.
 - Tuned Rtl modal positions.
 - Cleaned up Dropdown menu alignment in the header.
+- Refined Icon font alignment.
 
 ## [4.0.0] - 2026-08-12
 
