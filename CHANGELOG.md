@@ -411,6 +411,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Tuned Shop filter sidebar.
 - Cleaned up Nav link active states.
 - Tuned Carousel navigation dots.
+- Simplified Google map embed aspect ratio.
 
 ## [4.0.0] - 2026-08-12
 
