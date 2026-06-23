@@ -414,6 +414,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Simplified Google map embed aspect ratio.
 - Polished Modal close button position.
 - Streamlined Sidebar widget spacing.
+- Tuned Product grid image ratios.
 
 ## [4.0.0] - 2026-08-12
 
