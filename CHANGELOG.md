@@ -413,6 +413,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Tuned Carousel navigation dots.
 - Simplified Google map embed aspect ratio.
 - Polished Modal close button position.
+- Streamlined Sidebar widget spacing.
 
 ## [4.0.0] - 2026-08-12
 
