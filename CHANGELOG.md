@@ -420,6 +420,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Updated Dropdown chevron rotation.
 - Refined Responsive type scale.
 - Polished Rtl form paddings.
+- Tuned Tab indicator alignment.
 
 ## [4.0.0] - 2026-08-12
 
