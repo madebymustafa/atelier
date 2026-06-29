@@ -421,6 +421,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Refined Responsive type scale.
 - Polished Rtl form paddings.
 - Tuned Tab indicator alignment.
+- Refined Rtl portfolio filters.
 
 ## [4.0.0] - 2026-08-12
 
