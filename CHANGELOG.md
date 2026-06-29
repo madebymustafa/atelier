@@ -423,6 +423,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Tuned Tab indicator alignment.
 - Refined Rtl portfolio filters.
 - Refined Tab indicator alignment.
+- Optimized Focus-visible styling.
 
 ## [4.0.0] - 2026-08-12
 
