@@ -430,6 +430,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Simplified Blog grid column gaps.
 - Streamlined Page title typography scale.
 - Optimized Countdown timer alignment.
+- Tightened Dropdown chevron rotation.
 
 ## [4.0.0] - 2026-08-12
 
