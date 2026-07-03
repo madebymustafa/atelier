@@ -428,6 +428,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Tuned Checkout form spacing.
 - Cleaned up Breadcrumb separators.
 - Simplified Blog grid column gaps.
+- Streamlined Page title typography scale.
 
 ## [4.0.0] - 2026-08-12
 
