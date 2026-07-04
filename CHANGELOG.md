@@ -432,6 +432,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Optimized Countdown timer alignment.
 - Tightened Dropdown chevron rotation.
 - Tuned Image lazy-loading attributes.
+- Refined Selection colors.
 
 ## [4.0.0] - 2026-08-12
 
