@@ -437,6 +437,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Tightened Mobile menu closing behavior.
 - Optimized Shop filter sidebar.
 - Streamlined Breadcrumb separators.
+- Tightened Print stylesheet coverage.
 
 ## [4.0.0] - 2026-08-12
 
