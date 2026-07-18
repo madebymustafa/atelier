@@ -445,6 +445,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Streamlined Rtl modal positions.
 - Fixed Social icon hover states.
 - Polished Gallery lightbox captions.
+- Simplified Email template table layout.
 
 ## [4.0.0] - 2026-08-12
 
