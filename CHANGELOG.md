@@ -443,6 +443,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Optimized Transparent header readability.
 - Polished Blog grid column gaps.
 - Streamlined Rtl modal positions.
+- Fixed Social icon hover states.
 
 ## [4.0.0] - 2026-08-12
 
