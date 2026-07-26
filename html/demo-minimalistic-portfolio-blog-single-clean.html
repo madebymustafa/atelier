@@ -1,0 +1,441 @@
+﻿<!doctype html>
+<html class="no-js" lang="en">
+    <head>
+        <title>Atelier - The Multipurpose HTML5 Template</title>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="author" content="Atelier">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+        <meta name="description" content="Elevate your online presence with Atelier - a modern, versatile, multipurpose Bootstrap 5 responsive HTML5, SCSS template using highly creative 60+ ready demos.">
+        <!-- favicon icon -->
+        <link rel="shortcut icon" href="images/favicon.png">
+        <link rel="apple-touch-icon" href="images/apple-touch-icon-57x57.png">
+        <link rel="apple-touch-icon" sizes="72x72" href="images/apple-touch-icon-72x72.png">
+        <link rel="apple-touch-icon" sizes="114x114" href="images/apple-touch-icon-114x114.png">
+        <!-- google fonts preconnect -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <!-- style sheets and font icons  -->
+        <link rel="stylesheet" href="css/vendors.min.css" />
+        <link rel="stylesheet" href="css/icon.min.css" />
+        <link rel="stylesheet" href="css/style.css"/>
+        <link rel="stylesheet" href="css/responsive.css"/>
+        <link rel="stylesheet" href="demos/minimalistic-portfolio/minimalistic-portfolio.css" />
+    </head>
+    <body data-smooth-scroll="true" data-smooth-scroll-ease="0.08" data-mobile-nav-style="full-screen-menu" data-mobile-nav-bg-color="#2d2c2b" class="overflow-x-hidden bg-dark-gray">
+        <canvas id="noiseCanvas" class="noise" data-noise-color="#ffffff" data-noise-opacity="0.09" data-noise-density="1"></canvas>
+        <!-- start header -->
+        <header>
+            <!-- start navigation -->
+            <nav class="navbar navbar-expand-lg header-transparent bg-transparent header-dark disable-fixed border-bottom border-color-transparent-white-light" data-header-hover="dark">
+                <div class="container-fluid">
+                    <div class="col-auto col-lg-3 me-lg-0 me-auto">
+                        <a class="navbar-brand" href="demo-minimalistic-portfolio.html">
+                            <img src="images/demo-minimalistic-portfolio-white-logo.png" data-at2x="images/demo-minimalistic-portfolio-white-logo@2x.png" alt="" class="default-logo">
+                            <img src="images/demo-minimalistic-portfolio-white-logo.png" data-at2x="images/demo-minimalistic-portfolio-white-logo@2x.png" alt="" class="alt-logo">
+                            <img src="images/demo-minimalistic-portfolio-white-logo.png" data-at2x="images/demo-minimalistic-portfolio-white-logo@2x.png" alt="" class="mobile-logo"> 
+                        </a>
+                    </div>
+                    <div class="col-auto align-items-center d-none d-lg-flex">
+                        <p class="mb-0">A journey of creative energy.</p>
+                    </div>
+                    <div class="col-auto col-lg-3 text-end">
+                        <div class="header-icon">
+                            <span class="me-70px d-none d-md-inline-block">EST — 2018</span>
+                            <div class="header-push-button hamburger-push-button icon sm-pe-0">
+                                <div class="push-button"> 
+                                    <span></span>
+                                    <span></span>
+                                    <b class="push-button-text position-absolute top-4px left-minus-50px fw-400">Menu</b>
+                                </div> 
+                            </div> 
+                        </div>
+                    </div>
+                </div>
+            </nav>
+            <!-- end navigation -->
+            <!-- start hamburger menu -->
+            <div class="push-menu hamburger-nav hamburger-menu-simple header-dark bg-dark-gray">
+                <span class="close-menu text-dark-gray bg-white"><i class="fa-solid fa-xmark"></i></span>
+                <div class="container h-100">                    
+                    <div class="row align-items-center justify-content-center h-100">
+                        <div class="col-md-12 text-center">
+                            <a class="hamburger-logo" href="demo-minimalistic-portfolio.html">
+                                <img src="images/demo-minimalistic-portfolio-menu-white-logo.png" data-at2x="images/demo-minimalistic-portfolio-menu-white-logo@2x.png" alt="">
+                            </a>
+                        </div>
+                        <div class="col-xl-8 col-lg-7 col-md-6 d-none d-lg-inline-block">
+                            <span class="d-block mb-20px">&#10022; Established in 2018</span>
+                            <span class="fs-80 lg-fs-60 fw-400 w-85 lg-w-100 d-block">We are an award winning creative agency.</span>
+                        </div>
+                        <div class="col-xl-3 col-lg-4 offset-xl-1 col-md-5 text-center text-md-start">
+                            <div class="hamburger-menu menu-list-wrapper" data-scroll-options='{ "theme": "light" }'> 
+                                <ul class="menu-item-list p-0 text-center text-lg-start">
+                                    <li class="menu-item"><a href="demo-minimalistic-portfolio-about.html" class="nav-link">About</a></li>
+                                    <li class="menu-item"><a href="demo-minimalistic-portfolio-services.html" class="nav-link">Services</a></li>
+                                    <li class="menu-item"><a href="demo-minimalistic-portfolio-projects.html" class="nav-link">Projects</a></li>
+                                    <li class="menu-item"><a href="demo-minimalistic-portfolio-blog.html" class="nav-link">Blog</a></li>
+                                    <li class="menu-item"><a href="demo-minimalistic-portfolio-contact-us.html" class="nav-link">Contact</a></li>
+                                </ul> 
+                            </div> 
+                        </div>
+                        <div class="col-12 menu-text text-center pt-2 pb-2 order-3 d-none d-lg-inline-block"> 
+                            <div class="divider-style-03 divider-style-03-01 border-color-transparent-white-light mb-3"></div>
+                            <span class="fs-22 fw-300 d-inline-block align-middle mb-0">Let's build something great together</span>
+                            <div class="separator-line-1px d-inline-block align-middle ms-20px me-20px mt-5px w-50px bg-white"></div>
+                            <a href="mailto:info@yourdomain.com" class="fs-22 fw-300 d-inline-block align-middle">info@yourdomain.com</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- end hamburger menu -->
+        </header>
+        <!-- end header -->
+        <!-- start section -->
+        <section class="ipad-top-space-margin py-0" data-parallax-background-ratio="0.5" style="background-image: url(https://placehold.co/1920x1100)">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-xxl-7 col-xl-9 col-lg-12 d-flex flex-column justify-content-center full-screen md-h-600px">
+                        <div class="ps-15 pe-15 md-ps-10 md-pe-10 sm-px-0" data-anime='{ "el": "childs", "translateX": [50, 0], "opacity": [0,1], "duration": 1200, "delay": 0, "staggervalue": 150, "easing": "easeOutQuad" }'>
+                            <span class="fs-20 mb-5 d-inline-block">Posted by <a href="#" class="text-white-hover fw-400 text-decoration-line-bottom">colene landin</a></span>
+                            <h1 class="fw-400 mb-6">Transforming your portfolio with a minimalistic design.</h1>
+                            <a href="#" class="btn btn-base-color btn-medium fw-600">Interior design</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- end section -->
+        <!-- start section -->
+        <section>
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8" data-anime='{ "el": "childs", "translateY": [50, 0], "opacity": [0,1], "duration": 1200, "delay": 0, "staggervalue": 150, "easing": "easeOutQuad" }'>
+                        <div class="dropcap-style-04">
+                            <p><span class="first-letter first-letter-block border first-letter-round border-2 border-color-charcoal-grey">N</span>lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+                        </div>
+                        <div class="text-center mt-6">
+                            <h2 class="h4 fw-400 mx-auto mb-15px xl-w-100">Architecture tends to consume everything else it has become one's entire life.</h2>
+                            <span class="text-uppercase fs-15 ls-2px text-base-color">- Shoko mugikura -</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- end section -->
+        <!-- start section -->
+        <section class="one-fourth-screen" data-parallax-background-ratio="0.5" style="background-image: url(https://placehold.co/1920x1080)"></section>
+        <!-- end section -->
+        <!-- start section -->
+        <section class="bg-dark-gray">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8 last-paragraph-no-margin" data-anime='{ "el": "childs", "translateY": [50, 0], "opacity": [0,1], "duration": 1200, "delay": 0, "staggervalue": 150, "easing": "easeOutQuad" }'>
+                        <h3 class="h4 fw-400">Tomorrow is the most important thing in life comes into us at midnight very clean.</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent ullamcorper ex nunc, in fringilla orci fringilla sed. Nam semper odio eu urna viverra, eu luctus mauris sollicitudin. Morbi ultricies est et odio vehicula, vel lacinia ipsum ullamcorper. Mauris mattis placerat quam, aliquam vestibulum dui bibendum eu. Curabitur eu euismod ex, et hendrerit purus. Donec condimentum vel neque id iaculis. Etiam dui id dolor lobortis cursus ac maximus nisl. In sodales lacus nec cursus varius. Nulla est quam.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- end section -->
+        <!-- start section -->
+        <section class="bg-dark-gray py-0">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-12" data-anime='{ "el": "childs", "translateY": [50, 0], "opacity": [0,1], "duration": 1200, "delay": 0, "staggervalue": 150, "easing": "easeOutQuad" }'>
+                        <img src="https://placehold.co/1200x700" class="w-100 mb-7" alt="">
+                        <img src="https://placehold.co/1200x700" class="w-100" alt="">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- end section -->
+        <!-- start section -->
+        <section>
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8 last-paragraph-no-margin" data-anime='{ "el": "childs", "translateY": [50, 0], "opacity": [0,1], "duration": 1200, "delay": 0, "staggervalue": 150, "easing": "easeOutQuad" }'>
+                        <h4 class="fw-400 mb-15px">Architecture is inhabited sculpture</h4>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent ullamcorper ex nunc, in fringilla orci fringilla sed. Nam semper odio eu urna viverra, eu luctus mauris sollicitudin. Morbi ultricies est et odio vehicula, vel lacinia ipsum ullamcorper. Mauris mattis placerat quam, aliquam vestibulum dui bibendum eu. Curabitur eu euismod ex, et hendrerit purus. Donec condimentum vel neque id iaculis. Etiam dui id dolor lobortis cursus ac maximus nisl. In sodales lacus nec cursus varius. Nulla est quam.</p>
+                        <h4 class="fw-400 mb-15px mt-6">A room is not a room without light</h4>
+                        <p>Morbi ultricies est et odio vehicula, vel lacinia ipsum ullamcorper. Mauris mattis placerat quam, aliquam vestibulum dui bibendum eu. Curabitur eu euismod ex, et hendrerit purus. Donec condimentum vel neque id iaculis. Etiam dui id dolor lobortis cursus ac maximus nisl. In sodales lacus nec cursus varius.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- end section -->
+        <!-- start section -->
+        <section class="bg-dark-gray pt-0"> 
+            <div class="container">
+                <div class="row justify-content-center" data-anime='{ "el": "childs", "translateY": [0, 0], "opacity": [0,1], "duration": 1200, "delay": 0, "staggervalue": 150, "easing": "easeOutQuad" }'>
+                    <div class="col-lg-8">
+                        <div class="row mb-30px">
+                            <div class="tag-cloud col-md-9 text-center text-md-start sm-mb-15px">
+                                <a href="demo-architecture-blog.html">Architecture</a> 
+                                <a href="demo-architecture-blog.html">Interior</a>
+                                <a href="demo-architecture-blog.html">Landscape</a>
+                                <a href="demo-architecture-blog.html">Residential</a>
+                            </div> 
+                            <div class="tag-cloud col-md-3 text-uppercase text-center text-md-end">
+                                <a class="likes-count fw-500 mx-0" href="#"><i class="fa-regular fa-heart text-red me-10px"></i><span class="text-white-hover">05 Likes</span></a>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-12 mb-6">
+                                <div class="bg-nero-grey d-block d-md-flex w-100 box-shadow-extra-large align-items-center border-radius-4px p-7 sm-p-35px">
+                                    <div class="w-140px text-center me-50px sm-mx-auto">
+                                        <img src="https://placehold.co/125x125" class="rounded-circle w-120px" alt="">
+                                        <a href="demo-architecture-blog.html" class="fw-500 mt-20px d-inline-block lh-20">Colene Landin</a>
+                                        <span class="fs-15 lh-20 d-block sm-mb-15px">Co-founder</span>
+                                    </div>
+                                    <div class="w-75 sm-w-100 text-center text-md-start last-paragraph-no-margin">
+                                        <p>Lorem ipsum is simply dummy text of the printing and typesetting industry. Lorem ipsum has been the industry's standard dummy text ever since the 1500s when an unknown printer took a galley of type.</p>
+                                        <a href="demo-architecture-blog.html" class="btn btn-link btn-large mt-15px text-white">All author posts</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row justify-content-center">
+                            <div class="col-12 text-center elements-social social-icon-style-04">
+                                <ul class="medium-icon light">
+                                    <li><a class="facebook" href="https://www.facebook.com/" target="_blank"><i class="fa-brands fa-facebook-f"></i><span></span></a></li>
+                                    <li><a class="twitter" href="http://www.twitter.com" target="_blank"><i class="fa-brands fa-twitter"></i><span></span></a></li>
+                                    <li><a class="instagram" href="http://www.instagram.com" target="_blank"><i class="fa-brands fa-instagram"></i><span></span></a></li>
+                                    <li><a class="linkedin" href="http://www.linkedin.com" target="_blank"><i class="fa-brands fa-linkedin-in"></i><span></span></a></li> 
+                                    <li><a class="behance" href="http://www.behance.com/" target="_blank"><i class="fa-brands fa-behance"></i><span></span></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- end section -->
+        <!-- start section -->
+        <section class="bg-nero-grey overlap-height"> 
+            <div class="container">
+                <div class="row justify-content-center mb-1 sm-mb-7">
+                    <div class="col-lg-7 text-center" data-anime='{ "el": "childs", "translateY": [50, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>
+                        <span class="text-base-color fs-12 fw-600 ls-3px text-uppercase d-inline-block">You may also like</span>
+                        <h4 class="fw-400">Related posts</h4>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12">
+                        <ul class="blog-metro blog-wrapper grid-loading grid grid-3col xl-grid-3col lg-grid-3col md-grid-2col sm-grid-2col xs-grid-1col gutter-extra-large" data-anime='{ "el": "childs", "translateY": [50, 0], "opacity": [0,1], "duration": 1200, "delay": 0, "staggervalue": 150, "easing": "easeOutQuad" }'>
+                            <li class="grid-sizer"></li>
+                            <!-- start blog item -->
+                            <li class="grid-item">
+                                <figure class="position-relative mb-0 overflow-hidden">
+                                    <div class="blog-image bg-dark-slate-blue">
+                                        <a href="demo-architecture-blog-single-clean.html"><img src="https://placehold.co/600x600" alt="" /></a>
+                                        <div class="blog-overlay"></div>
+                                    </div>
+                                    <figcaption class="d-flex flex-column justify-content-end h-100 p-50px lg-p-25px">
+                                        <div class="blog-categories mb-auto">
+                                            <a href="demo-architecture-blog-single-clean.html" class="categories-btn bg-white text-dark-gray text-uppercase fw-500 ms-0 mb-auto align-self-start">Architect</a>
+                                        </div> 
+                                        <a href="demo-architecture-blog-single-clean.html" class="card-title fs-22 fw-400">Everything designed things are designed.</a>
+                                    </figcaption>
+                                </figure>
+                            </li>                            
+                            <!-- end blog item -->
+                            <!-- start blog item -->
+                            <li class="grid-item">
+                                <figure class="position-relative mb-0 overflow-hidden">
+                                    <div class="blog-image bg-dark-slate-blue">
+                                        <a href="demo-architecture-blog-single-clean.html"><img src="https://placehold.co/600x600" alt="" /></a>
+                                        <div class="blog-overlay"></div>
+                                    </div>
+                                    <figcaption class="d-flex flex-column justify-content-end h-100 p-50px lg-p-25px">
+                                        <div class="blog-categories mb-auto">
+                                            <a href="demo-architecture-blog-single-clean.html" class="categories-btn bg-white text-dark-gray text-uppercase fw-500 ms-0 mb-auto align-self-start">Interior</a>
+                                        </div> 
+                                        <a href="demo-architecture-blog-single-clean.html" class="card-title fs-22 fw-400">Teamwork is essential for small teams challenges.</a>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <!-- end blog item -->
+                            <!-- start blog item -->
+                            <li class="grid-item">
+                                <figure class="position-relative mb-0 overflow-hidden">
+                                    <div class="blog-image bg-dark-slate-blue">
+                                        <a href="demo-architecture-blog-single-clean.html"><img src="https://placehold.co/600x600" alt="" /></a>
+                                        <div class="blog-overlay"></div>
+                                    </div>
+                                    <figcaption class="d-flex flex-column justify-content-end h-100 p-50px lg-p-25px">
+                                        <div class="blog-categories mb-auto">
+                                            <a href="demo-architecture-blog-single-clean.html" class="categories-btn bg-white text-dark-gray text-uppercase fw-500 ms-0 mb-auto align-self-start">Landscape</a>
+                                        </div> 
+                                        <a href="demo-architecture-blog-single-clean.html" class="card-title fs-22 fw-400">Some people just try to celebrate joys of life.</a>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <!-- end blog item -->
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- end section -->
+        <!-- start section -->
+        <section>
+            <div class="container">
+                <div class="row justify-content-center" data-anime='{ "el": "childs", "translateY": [0, 0], "opacity": [0,1], "duration": 1200, "delay": 0, "staggervalue": 150, "easing": "easeOutQuad" }'>
+                    <div class="col-lg-9 text-center mb-2"> 
+                        <h4 class="h6 fw-400">4 Comments</h4>
+                    </div>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-lg-9">
+                        <ul class="blog-comment" data-anime='{ "el": "childs", "translateY": [0, 0], "opacity": [0,1], "duration": 1200, "delay": 0, "staggervalue": 150, "easing": "easeOutQuad" }'>
+                            <li>
+                                <div class="d-block d-md-flex w-100 align-items-center align-items-md-start ">
+                                    <div class="w-90px sm-w-65px sm-mb-10px">
+                                        <img src="https://placehold.co/130x130" class="rounded-circle" alt="">
+                                    </div>
+                                    <div class="w-100 ps-30px last-paragraph-no-margin sm-ps-0">
+                                        <a href="#" class="fw-500">Herman Miller</a>
+                                        <a href="#comments" class="btn-reply text-uppercase section-link">Reply</a>
+                                        <div class="fs-14 lh-24 mb-10px">17 July 2020, 6:05 PM</div>
+                                        <p class="w-85 sm-w-100">Lorem ipsum is simply dummy text of the printing and typesetting industry. Lorem ipsum has been the industry's standard dummy text ever since the make book.</p>
+                                    </div>
+                                </div>
+                                <ul class="child-comment">
+                                    <li>
+                                        <div class="d-block d-md-flex w-100 align-items-center align-items-md-start ">
+                                            <div class="w-90px sm-w-65px sm-mb-10px">
+                                                <img src="https://placehold.co/130x130" class="rounded-circle" alt="">
+                                            </div>
+                                            <div class="w-100 ps-30px last-paragraph-no-margin sm-ps-0">
+                                                <a href="#" class="fw-500">Wilbur Haddock</a>
+                                                <a href="#comments" class="btn-reply text-uppercase section-link">Reply</a>
+                                                <div class="fs-14 lh-24 mb-10px">18 July 2020, 10:19 PM</div>
+                                                <p class="w-85 sm-w-100">Lorem ipsum is simply dummy text of the printing and typesetting industry. Lorem ipsum has been the industry's standard dummy text ever since.</p>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="d-block d-md-flex w-100 align-items-center align-items-md-start border-radius-5px p-50px md-p-30px sm-p-20px bg-nero-grey">
+                                            <div class="w-90px sm-w-65px sm-mb-10px">
+                                                <img src="https://placehold.co/130x130" class="rounded-circle" alt="">
+                                            </div>
+                                            <div class="w-100 ps-30px last-paragraph-no-margin sm-ps-0">
+                                                <a href="#" class="text-white-hover fw-500">Colene Landin</a>
+                                                <a href="#comments" class="btn-reply text-uppercase section-link">Reply</a>
+                                                <div class="fs-14 lh-24 mb-10px">18 July 2020, 12:39 PM</div>
+                                                <p class="w-85 sm-w-100">Lorem ipsum is simply dummy text of the printing and typesetting industry. Ipsum has been the industry's standard dummy text.</p>
+                                            </div>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li>
+                                <div class="d-block d-md-flex w-100 align-items-center align-items-md-start ">
+                                    <div class="w-90px sm-w-65px sm-mb-10px">
+                                        <img src="https://placehold.co/130x130" class="rounded-circle" alt="">
+                                    </div>
+                                    <div class="w-100 ps-30px last-paragraph-no-margin sm-ps-0">
+                                        <a href="#" class="fw-500">Jennifer Freeman</a>
+                                        <a href="#comments" class="btn-reply text-uppercase section-link">Reply</a>
+                                        <div class="fs-14 lh-24 mb-10px">19 July 2020, 8:25 PM</div>
+                                        <p class="w-85 sm-w-100">Lorem ipsum is simply dummy text of the printing and typesetting industry. Lorem ipsum has been the industry's standard dummy text ever since the make a type specimen book.</p>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul> 
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- end section -->
+        <!-- start section -->
+        <section id="comments" class="pt-0">
+            <div class="container" data-anime='{ "el": "childs", "translateY": [0, 0], "opacity": [0,1], "duration": 1200, "delay": 0, "staggervalue": 150, "easing": "easeOutQuad" }'>
+                <div class="row justify-content-center">
+                    <div class="col-lg-9 mb-3 sm-mb-6">
+                        <h4 class="h6 fw-400 mb-5px">Write a comment</h4>
+                        <div class="mb-5px">Your email address will not be published. Required fields are marked *</div>
+                    </div>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-lg-9">
+                        <form action="email-templates/contact-form.php" method="post" class="row contact-form-style-02">
+                            <div class="col-md-6 mb-30px">
+                                <input class="input-name border-radius-4px border-color-charcoal-grey bg-transparent form-control required" type="text" name="name" placeholder="Enter your name*">
+                            </div> 
+                            <div class="col-md-6 mb-30px">
+                                <input class="border-radius-4px border-color-charcoal-grey bg-transparent form-control required" type="email" name="email" placeholder="Enter your email address*">
+                            </div> 
+                            <div class="col-md-12 mb-30px">
+                                <textarea class="border-radius-4px border-color-charcoal-grey bg-transparent form-control" cols="40" rows="4" name="comment" placeholder="Your message"></textarea>
+                            </div> 
+                            <div class="col-12">
+                                <input type="hidden" name="redirect" value="">
+                                <button class="btn btn-white btn-small btn-round-edge fw-600 submit" type="submit">Post Comment</button>
+                                <div class="form-results mt-20px d-none"></div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- end section -->
+        <!-- start footer -->
+        <footer class="footer-dark bg-black overflow-hidden ps-65px pe-65px xxl-pe-2 xxl-ps-2 sm-pe-0 sm-ps-0 pb-0">
+            <div class="container-fluid">                
+                <div class="row justify-content-center">
+                    <!-- start footer logo -->
+                    <div class="col-sm-6 col-md-4 col-lg-5 col-xl-3 col-xxl-2 sm-mb-30px">
+                        <a href="demo-minimalistic-portfolio.html" class="footer-logo d-inline-block mb-20px" aria-label="logo"><img src="images/demo-minimalistic-portfolio-white-logo.png" data-at2x="images/demo-minimalistic-portfolio-white-logo@2x.png" alt=""></a>
+                        <span class="d-block"><a class="hover-arrow-swipe d-inline-flex align-items-center mt-70px sm-mt-0" href="demo-minimalistic-portfolio-contact-us.html">Let's work together<span class="icon-wrap bottom-to-top"><i class="feather icon-feather-arrow-up-right ms-5px p-0 first icon"></i><i class="feather icon-feather-arrow-up-right ms-5px p-0 second icon"></i></span></a></span>
+                    </div>
+                    <!-- end footer logo -->
+                    <!-- start menu -->
+                    <div class="col-6 col-lg-2 col-xl-2 col-md-2 offset-xl-2 offset-xxl-3 order-3 order-md-2">
+                        <span class="fs-15 fw-500 text-uppercase d-block mb-10px">Quick links</span>
+                        <ul>
+                            <li><a href="demo-minimalistic-portfolio-about.html">About us</a></li>
+                            <li><a href="demo-minimalistic-portfolio-services.html">Services</a></li>
+                            <li><a href="demo-minimalistic-portfolio-projects.html">Projects</a></li>
+                            <li><a href="demo-minimalistic-portfolio-blog.html">Blog</a></li>
+                        </ul>
+                    </div>
+                    <!-- end menu -->
+                    <!-- start footer address -->
+                    <div class="col-6 col-lg-2 col-xl-2 col-md-2 order-last order-md-3">
+                        <span class="fs-15 fw-500 text-uppercase d-block mb-10px">Follow us</span>
+                        <ul>
+                            <li><a href="https://www.instagram.com/" target="_blank">Instagram</a></li>
+                            <li><a href="https://www.facebook.com/" target="_blank">Facebook</a></li>
+                            <li><a href="https://www.youtube.com/" target="_blank">YouTube</a></li>
+                            <li><a href="http://www.twitter.com" target="_blank">Twitter</a></li>
+                        </ul>
+                    </div>
+                    <!-- end footer address -->
+                    <!-- start footer menu -->
+                    <div class="col-sm-6 col-md-4 col-lg-3 col-xl-3 col-xxl-2 last-paragraph-no-margin sm-mb-30px order-2 order-md-last">
+                        <span class="fs-15 fw-500 text-uppercase d-block mb-10px">Contact</span>
+                        <p class="w-80 xxl-w-100 md-w-100 mb-10px">Level 5, Rosemont Creative NY 10245, United States</p>
+                        <div><a href="tel:15558421999">+1 (123) 456-7890</a></div>
+                        <div><a href="mailto:hello@quillvibeagency.com">hello@quillvibeagency.com</a></div>
+                    </div>
+                    <!-- end footer menu -->         
+                </div>
+                <div class="row mt-5 xs-mt-8 lg-mb-10px sm-mb-20px">
+                    <div class="col-12 text-center">
+                        <span class="fs-225 xs-fs-60 sm-fs-90 md-fs-110 lg-fs-130 xl-fs-150 xxl-fs-180 fw-500 text-white-space-nowrap">&copy;2026 Quill-vibe</span>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- end footer -->
+        <!-- start Atelier progressive blur -->
+        <div class="atelier-progressive-blur atelier-progressive-blur-bottom" blur-bottom="yes" style="--progressive-blur-height:15vh"></div>
+        <!-- end Atelier progressive blur -->
+        <!-- javascript libraries -->
+        <script type="text/javascript" src="js/jquery.js"></script>
+        <script type="text/javascript" src="js/vendors.min.js"></script>
+        <script type="text/javascript" src="js/main.js"></script>
+    </body>
+</html>
