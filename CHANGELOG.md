@@ -451,6 +451,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Tightened Portfolio filter bar layout.
 - Hardened Rtl blog alignment.
 - Simplified Selection colors.
+- Improved Print stylesheet coverage.
 
 ## [4.0.0] - 2026-08-12
 
