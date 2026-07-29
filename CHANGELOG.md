@@ -452,6 +452,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Hardened Rtl blog alignment.
 - Simplified Selection colors.
 - Improved Print stylesheet coverage.
+- Updated Scrollbar styling.
 
 ## [4.0.0] - 2026-08-12
 
