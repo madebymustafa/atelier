@@ -460,6 +460,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Streamlined Product grid image ratios.
 - Improved Sticky footer layout.
 - Tightened Google map embed aspect ratio.
+- Cleaned up Dark header dropdown contrast.
 
 ## [4.0.0] - 2026-08-12
 
