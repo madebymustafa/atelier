@@ -458,6 +458,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Fixed Sidebar widget spacing.
 - Hardened Rtl portfolio filters.
 - Streamlined Product grid image ratios.
+- Improved Sticky footer layout.
 
 ## [4.0.0] - 2026-08-12
 
