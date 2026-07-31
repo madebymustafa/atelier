@@ -1,0 +1,377 @@
+﻿<!doctype html>
+<html class="no-js" lang="en">
+    <head>
+        <title>Atelier - The Multipurpose HTML5 Template</title>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="author" content="Atelier">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+        <meta name="description" content="Elevate your online presence with Atelier - a modern, versatile, multipurpose Bootstrap 5 responsive HTML5, SCSS template using highly creative 60+ ready demos.">
+        <!-- favicon icon -->
+        <link rel="shortcut icon" href="images/favicon.png">
+        <link rel="apple-touch-icon" href="images/apple-touch-icon-57x57.png">
+        <link rel="apple-touch-icon" sizes="72x72" href="images/apple-touch-icon-72x72.png">
+        <link rel="apple-touch-icon" sizes="114x114" href="images/apple-touch-icon-114x114.png">
+        <!-- google fonts preconnect -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <!-- style sheets and font icons  -->
+        <link rel="stylesheet" href="css/vendors.min.css" />
+        <link rel="stylesheet" href="css/icon.min.css" />
+        <link rel="stylesheet" href="css/style.css"/>
+        <link rel="stylesheet" href="css/responsive.css"/>
+        <link rel="stylesheet" href="demos/minimalistic-portfolio/minimalistic-portfolio.css" />
+    </head>
+    <body data-smooth-scroll="true" data-smooth-scroll-ease="0.08" data-mobile-nav-style="full-screen-menu" data-mobile-nav-bg-color="#2d2c2b" class="overflow-x-hidden bg-dark-gray">
+        <canvas id="noiseCanvas" class="noise" data-noise-color="#ffffff" data-noise-opacity="0.09" data-noise-density="1"></canvas>
+        <!-- start header -->
+        <header>
+            <!-- start navigation -->
+            <nav class="navbar navbar-expand-lg header-transparent bg-transparent header-dark disable-fixed border-bottom border-color-transparent-white-light" data-header-hover="dark">
+                <div class="container-fluid">
+                    <div class="col-auto col-lg-3 me-lg-0 me-auto">
+                        <a class="navbar-brand" href="demo-minimalistic-portfolio.html">
+                            <img src="images/demo-minimalistic-portfolio-white-logo.png" data-at2x="images/demo-minimalistic-portfolio-white-logo@2x.png" alt="" class="default-logo">
+                            <img src="images/demo-minimalistic-portfolio-white-logo.png" data-at2x="images/demo-minimalistic-portfolio-white-logo@2x.png" alt="" class="alt-logo">
+                            <img src="images/demo-minimalistic-portfolio-white-logo.png" data-at2x="images/demo-minimalistic-portfolio-white-logo@2x.png" alt="" class="mobile-logo"> 
+                        </a>
+                    </div>
+                    <div class="col-auto align-items-center d-none d-lg-flex">
+                        <p class="mb-0">A journey of creative energy.</p>
+                    </div>
+                    <div class="col-auto col-lg-3 text-end">
+                        <div class="header-icon">
+                            <span class="me-70px d-none d-md-inline-block">EST — 2018</span>
+                            <div class="header-push-button hamburger-push-button icon sm-pe-0">
+                                <div class="push-button"> 
+                                    <span></span>
+                                    <span></span>
+                                    <b class="push-button-text position-absolute top-4px left-minus-50px fw-400">Menu</b>
+                                </div> 
+                            </div> 
+                        </div>
+                    </div>
+                </div>
+            </nav>
+            <!-- end navigation -->
+            <!-- start hamburger menu -->
+            <div class="push-menu hamburger-nav hamburger-menu-simple header-dark bg-dark-gray">
+                <span class="close-menu text-dark-gray bg-white"><i class="fa-solid fa-xmark"></i></span>
+                <div class="container h-100">                    
+                    <div class="row align-items-center justify-content-center h-100">
+                        <div class="col-md-12 text-center">
+                            <a class="hamburger-logo" href="demo-minimalistic-portfolio.html">
+                                <img src="images/demo-minimalistic-portfolio-menu-white-logo.png" data-at2x="images/demo-minimalistic-portfolio-menu-white-logo@2x.png" alt="">
+                            </a>
+                        </div>
+                        <div class="col-xl-8 col-lg-7 col-md-6 d-none d-lg-inline-block">
+                            <span class="d-block mb-20px">&#10022; Established in 2018</span>
+                            <span class="fs-80 lg-fs-60 fw-400 w-85 lg-w-100 d-block">We are an award winning creative agency.</span>
+                        </div>
+                        <div class="col-xl-3 col-lg-4 offset-xl-1 col-md-5 text-center text-md-start">
+                            <div class="hamburger-menu menu-list-wrapper" data-scroll-options='{ "theme": "light" }'> 
+                                <ul class="menu-item-list p-0 text-center text-lg-start">
+                                    <li class="menu-item"><a href="demo-minimalistic-portfolio-about.html" class="nav-link">About</a></li>
+                                    <li class="menu-item"><a href="demo-minimalistic-portfolio-services.html" class="nav-link">Services</a></li>
+                                    <li class="menu-item"><a href="demo-minimalistic-portfolio-projects.html" class="nav-link">Projects</a></li>
+                                    <li class="menu-item"><a href="demo-minimalistic-portfolio-blog.html" class="nav-link">Blog</a></li>
+                                    <li class="menu-item"><a href="demo-minimalistic-portfolio-contact-us.html" class="nav-link">Contact</a></li>
+                                </ul> 
+                            </div> 
+                        </div>
+                        <div class="col-12 menu-text text-center pt-2 pb-2 order-3 d-none d-lg-inline-block"> 
+                            <div class="divider-style-03 divider-style-03-01 border-color-transparent-white-light mb-3"></div>
+                            <span class="fs-22 fw-300 d-inline-block align-middle mb-0">Let's build something great together</span>
+                            <div class="separator-line-1px d-inline-block align-middle ms-20px me-20px mt-5px w-50px bg-white"></div>
+                            <a href="mailto:info@yourdomain.com" class="fs-22 fw-300 d-inline-block align-middle">info@yourdomain.com</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- end hamburger menu -->
+        </header>
+        <!-- end header -->
+        <!-- start section -->
+        <section class="page-title-big-typography top-space-margin ps-65px pe-65px sm-pe-0 sm-ps-0 lg-pe-15px lg-ps-15px xxl-pe-45px xxl-ps-45px pb-50px position-relative">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-12">
+                        <h1 class="fs-180 sm-fs-100 md-fs-130 lg-fs-150 xl-fs-170 ls-minus-2px fw-400 sm-mb-15px" data-anime='{"translateY": [15, 0], "perspective": [1000,1000], "scale": [1.1, 1], "rotateX": [-50, 0], "opacity": [0,1], "duration": 800, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>Kaffa Roasters</h1>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- end section -->
+        <!-- start section -->
+        <section class="ps-65px pe-65px sm-pe-0 sm-ps-0 lg-pe-15px lg-ps-15px xxl-pe-45px xxl-ps-45px pt-0">
+            <div class="container-fluid">
+                <div class="row" data-anime='{ "el": "childs", "translateY": [50, 0], "opacity": [0,1], "duration": 1200, "delay": 0, "staggervalue": 150, "easing": "easeOutQuad" }'>
+                    <div class="col-md-7 col-lg-5 col-xxl-4 md-mb-50px sm-mb-30px">
+                        <!-- start features box item -->
+                        <div class="icon-with-text-style-01">
+                            <div class="feature-box feature-box-left-icon-middle last-paragraph-no-margin">
+                                <div class="feature-box-icon me-25px xl-me-15px animation-rotation">
+                                    <span class="fs-120 fw-500">✱</span>
+                                </div>
+                                <div class="feature-box-content">
+                                    <span class="fs-18 d-flex align-items-center mb-5px fw-400">Art through the lens!</span>
+                                    <p class="w-70 xl-w-90 lg-w-100">This conceptual project used mirrors, lighting, and minimal styling to explore the themes of duality and perception.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- end features box item -->
+                    </div>
+                    <div class="col-lg-7 col-xxl-6 offset-xxl-1" data-anime='{ "el": "childs", "translateY": [50, 0], "opacity": [0,1], "duration": 1200, "delay": 0, "staggervalue": 150, "easing": "easeOutQuad" }'>
+                        <span class="fs-26 d-block mb-45px" data-anime='{ "el": "lines", "translateY": [30, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>We combined product photography with live modeling to create a visual series that feels both sculptural and human. Every detail from color palette to post edit was tuned for brand harmony.</span>
+                        <div class="row g-0 row-cols-2 border-top border-color-transparent-white-light pt-20px pb-20px">
+                            <div class="col">
+                                <span class="fs-20">Year</span>
+                            </div>
+                            <div class="col ps-20px">
+                                <span class="fs-20">2026</span>
+                            </div>
+                        </div>
+                        <div class="row g-0 row-cols-2 border-top border-color-transparent-white-light pt-20px pb-20px">
+                            <div class="col">
+                                <span class="fs-20">Client</span>
+                            </div>
+                            <div class="col ps-20px">
+                                <span class="fs-20">Kaffa Roasters, UK</span>
+                            </div>
+                        </div>
+                        <div class="row g-0 row-cols-2 border-top border-color-transparent-white-light pt-20px pb-20px">
+                            <div class="col">
+                                <span class="fs-20">Services</span>
+                            </div>
+                            <div class="col ps-20px">
+                                <span class="fs-20">Branding, Design</span>
+                            </div>
+                        </div>
+                        <div class="row g-0 row-cols-2 border-top border-color-transparent-white-light pt-20px pb-20px">
+                            <div class="col">
+                                <span class="fs-20">Website</span>
+                            </div>
+                            <div class="col ps-20px">
+                                <a href="#" class="fs-20">www.kaffaroasters.com</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- end section -->
+        <!-- start section -->
+        <section class="pt-0 position-relative overflow-hidden">
+            <div class="one-third-screen lg-h-550px sm-h-350px skrollr-parallax magic-cursor round-cursor mx-auto" data-bottom-top="width: 54%" data-center-top="width: 92%;" data-parallax-background-ratio="0.5" style="background-image: url('https://placehold.co/1760x1100')"></div>
+        </section>
+        <!-- end section -->
+        <!-- start section -->
+        <section class="ps-65px pe-65px sm-pe-0 sm-ps-0 lg-pe-15px lg-ps-15px xxl-pe-45px xxl-ps-45px pt-0 pb-0">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-lg-11 col-xxl-9">
+                        <span class="fs-100 md-fs-70 lg-fs-80 xl-fs-90 fw-400 text-reveal-animation" data-text-reveal-color="#d9d9d9" data-text-highlight-color="#404040">An artistic exploration of identity and reflection through stylized photography.</span>
+                    </div>
+                </div>
+                <div class="row justify-content-end mt-15px lg-mt-30px mb-5 sm-mb-40px" data-anime='{ "el": "childs", "translateX": [30, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>
+                    <div class="col-md-6 col-lg-5 col-xxl-4">
+                        <span class="fs-18 d-flex align-items-center mb-10px fw-400">&#10022; Focused solutions. Real results.</span>
+                        <p class="w-60 lg-w-100 xl-w-80 mb-0">Everything we do is intentional. From design to development, each service is crafted to bring clarity, style and purpose.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- end section -->
+        <!-- start section -->
+        <section class="ps-65px pe-65px sm-pe-0 sm-ps-0 lg-pe-15px lg-ps-15px xxl-pe-45px xxl-ps-45px pt-0 overflow-hidden">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="outside-box-right-25 xs-outside-box-right-0">
+                            <div class="swiper swiper-width-auto magic-cursor" data-slider-options='{ "slidesPerView": "auto", "spaceBetween": 30, "loop": true, "pagination": { "el": ".swiper-pagination-bullets-09", "clickable": true }, "autoplay": { "delay": 3000, "disableOnInteraction": false }, "keyboard": { "enabled": true, "onlyInViewport": true }, "effect": "slide" }'>
+                                <div class="swiper-wrapper">
+                                    <!-- start content carousal item -->
+                                    <div class="swiper-slide transition-inner-all">
+                                        <img src="https://placehold.co/687x550" class="md-h-350px sm-h-250px" alt="" />
+                                    </div>
+                                    <!-- end content carousal item -->
+                                    <!-- start content carousal item -->
+                                    <div class="swiper-slide transition-inner-all">
+                                        <img src="https://placehold.co/468x550" class="md-h-350px sm-h-250px" alt="" />
+                                    </div>
+                                    <!-- end content carousal item -->
+                                    <!-- start content carousal item -->
+                                    <div class="swiper-slide transition-inner-all">
+                                        <img src="https://placehold.co/468x550" class="md-h-350px sm-h-250px" alt="" />
+                                    </div>
+                                    <!-- end content carousal item -->
+                                    <!-- start content carousal item -->
+                                    <div class="swiper-slide transition-inner-all">
+                                        <img src="https://placehold.co/716x550" class="md-h-350px sm-h-250px" alt="" />
+                                    </div>
+                                    <!-- end content carousal item -->
+                                    <!-- start content carousal item -->
+                                    <div class="swiper-slide transition-inner-all">
+                                        <img src="https://placehold.co/687x550" class="md-h-350px sm-h-250px" alt="" />
+                                    </div>
+                                    <!-- end content carousal item -->
+                                    <!-- start content carousal item -->
+                                    <div class="swiper-slide transition-inner-all">
+                                        <img src="https://placehold.co/468x550" class="md-h-350px sm-h-250px" alt="" />
+                                    </div>
+                                    <!-- end content carousal item -->
+                                    <!-- start content carousal item -->
+                                    <div class="swiper-slide transition-inner-all">
+                                        <img src="https://placehold.co/468x550" class="md-h-350px sm-h-250px" alt="" />
+                                    </div>
+                                    <!-- end content carousal item -->
+                                    <!-- start content carousal item -->
+                                    <div class="swiper-slide transition-inner-all">
+                                        <img src="https://placehold.co/716x550" class="md-h-350px sm-h-250px" alt="" />
+                                    </div>
+                                    <!-- end content carousal item -->
+                                </div>
+                            </div>
+                        </div>
+                        <!-- start slider pagination -->
+                        <!--<div class="swiper-pagination swiper-pagination-bullets-09 swiper-pagination-style-2 swiper-pagination-clickable swiper-pagination-bullets"></div>-->
+                        <!-- end slider pagination --> 
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- end section -->
+        <!-- start section -->
+        <section class="ps-65px pe-65px sm-pe-0 sm-ps-0 lg-pe-15px lg-ps-15px xxl-pe-45px xxl-ps-45px pt-0">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-lg-7 col-xxl-6 md-mb-50px">
+                        <h2 class="fw-400 mb-35px">We have harvest more of a thirties of price, who are there guarantee give the best has each project.</h2>
+                        <span class="fs-18 fw-400 d-flex align-items-center"><span class="h-1px w-50px bg-white me-15px"></span>Project From 2020</span>
+                    </div>
+                    <div class="col-lg-5 col-xl-4 offset-xl-1 offset-xxl-2">
+                        <p class="mb-25px">We design modern, responsive websites that balance aesthetics with functionality. From wireframes to final visuals, we focus on clarity usability, and engagement ensuring your site not only looks great but also guides visitors toward action.</p>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <ul class="list-style-04 fs-18 ps-30px">
+                                    <li>UX/UI Design</li>
+                                    <li>App Design</li>
+                                </ul>
+                            </div>
+                            <div class="col-md-6">
+                                <ul class="list-style-04 fs-18 ps-30px">
+                                    <li>Copywriting</li>
+                                    <li>Development</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- end section -->
+        <!-- start section -->
+        <section class="ps-65px pe-65px sm-pe-0 sm-ps-0 lg-pe-15px lg-ps-15px xxl-pe-45px xxl-ps-45px pt-0">
+            <div class="container-fluid position-relative">
+                <div class="d-md-flex flex-column align-items-center justify-content-center position-absolute right-50px md-right-30px top-minus-100px lg-top-minus-60px lg-w-130px">
+                    <img src="images/demo-minimalistic-portfolio-11.png" class="position-absolute" alt="">
+                    <img src="images/demo-minimalistic-portfolio-10.png" class="animation-rotation" alt="">
+                </div>
+                <div class="row mb-30px">
+                    <div class="col-md-6 sm-mb-30px">
+                        <img src="https://placehold.co/865x865" alt="">
+                    </div>
+                    <div class="col-md-6">
+                        <img src="https://placehold.co/865x865" alt="">
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-12">
+                        <img src="https://placehold.co/1760x865" alt="">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- end section -->
+        <!-- start section -->
+        <section class="py-0">
+            <div class="container-fluid"> 
+                <div class="row row-cols-1 row-cols-xl-2 row-cols-lg-2 row-cols-md-2">
+                    <!-- start pagination -->
+                    <div class="col portfolio-pagination px-0 border-top border-bottom border-end border-color-transparent-white-light">
+                        <a href="demo-digital-agency-single-project-minimal.html" class="d-flex justify-content-center justify-content-md-between align-items-center pe-8 pt-4 pb-4 ps-6 lg-p-50px md-p-35px">
+                            <div class="bg-fancy-image bg-black"></div>
+                            <div class="btn-slide-icon-left"><span class="d-inline-block fs-24">Previous project</span></div>
+                        </a> 
+                    </div>
+                    <!-- end pagination -->
+                    <!-- start pagination -->
+                    <div class="col portfolio-pagination px-0 border-top border-bottom border-color-transparent-white-light">
+                        <a href="demo-interactive-portfolio-single-project-modern.html" class="d-flex justify-content-center justify-content-md-end align-items-center ps-8 pt-4 pb-4 pe-6 lg-p-50px md-p-35px">
+                            <div class="bg-fancy-image bg-black"></div>
+                            <div class="btn-slide-icon-right"><span class="d-inline-block fs-24">Next project</span></div>
+                        </a> 
+                    </div>
+                    <!-- end pagination --> 
+                </div>
+            </div>
+        </section>
+        <!-- end section -->
+        <!-- start footer -->
+        <footer class="footer-dark bg-black overflow-hidden ps-65px pe-65px xxl-pe-2 xxl-ps-2 sm-pe-0 sm-ps-0 pb-0">
+            <div class="container-fluid">                
+                <div class="row justify-content-center">
+                    <!-- start footer logo -->
+                    <div class="col-sm-6 col-md-4 col-lg-5 col-xl-3 col-xxl-2 sm-mb-30px">
+                        <a href="demo-minimalistic-portfolio.html" class="footer-logo d-inline-block mb-20px" aria-label="logo"><img src="images/demo-minimalistic-portfolio-white-logo.png" data-at2x="images/demo-minimalistic-portfolio-white-logo@2x.png" alt=""></a>
+                        <span class="d-block"><a class="hover-arrow-swipe d-inline-flex align-items-center mt-70px sm-mt-0" href="demo-minimalistic-portfolio-contact-us.html">Let's work together<span class="icon-wrap bottom-to-top"><i class="feather icon-feather-arrow-up-right ms-5px p-0 first icon"></i><i class="feather icon-feather-arrow-up-right ms-5px p-0 second icon"></i></span></a></span>
+                    </div>
+                    <!-- end footer logo -->
+                    <!-- start menu -->
+                    <div class="col-6 col-lg-2 col-xl-2 col-md-2 offset-xl-2 offset-xxl-3 order-3 order-md-2">
+                        <span class="fs-15 fw-500 text-uppercase d-block mb-10px">Quick links</span>
+                        <ul>
+                            <li><a href="demo-minimalistic-portfolio-about.html">About us</a></li>
+                            <li><a href="demo-minimalistic-portfolio-services.html">Services</a></li>
+                            <li><a href="demo-minimalistic-portfolio-projects.html">Projects</a></li>
+                            <li><a href="demo-minimalistic-portfolio-blog.html">Blog</a></li>
+                        </ul>
+                    </div>
+                    <!-- end menu -->
+                    <!-- start footer address -->
+                    <div class="col-6 col-lg-2 col-xl-2 col-md-2 order-last order-md-3">
+                        <span class="fs-15 fw-500 text-uppercase d-block mb-10px">Follow us</span>
+                        <ul>
+                            <li><a href="https://www.instagram.com/" target="_blank">Instagram</a></li>
+                            <li><a href="https://www.facebook.com/" target="_blank">Facebook</a></li>
+                            <li><a href="https://www.youtube.com/" target="_blank">YouTube</a></li>
+                            <li><a href="http://www.twitter.com" target="_blank">Twitter</a></li>
+                        </ul>
+                    </div>
+                    <!-- end footer address -->
+                    <!-- start footer menu -->
+                    <div class="col-sm-6 col-md-4 col-lg-3 col-xl-3 col-xxl-2 last-paragraph-no-margin sm-mb-30px order-2 order-md-last">
+                        <span class="fs-15 fw-500 text-uppercase d-block mb-10px">Contact</span>
+                        <p class="w-80 xxl-w-100 md-w-100 mb-10px">Level 5, Rosemont Creative NY 10245, United States</p>
+                        <div><a href="tel:15558421999">+1 (123) 456-7890</a></div>
+                        <div><a href="mailto:hello@quillvibeagency.com">hello@quillvibeagency.com</a></div>
+                    </div>
+                    <!-- end footer menu -->         
+                </div>
+                <div class="row mt-5 xs-mt-8 lg-mb-10px sm-mb-20px">
+                    <div class="col-12 text-center">
+                        <span class="fs-225 xs-fs-60 sm-fs-90 md-fs-110 lg-fs-130 xl-fs-150 xxl-fs-180 fw-500 text-white-space-nowrap">&copy;2026 Quill-vibe</span>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- end footer -->
+        <!-- start Atelier progressive blur -->
+        <div class="atelier-progressive-blur atelier-progressive-blur-bottom" blur-bottom="yes" style="--progressive-blur-height:15vh"></div>
+        <!-- end Atelier progressive blur -->
+        <!-- javascript libraries -->
+        <script type="text/javascript" src="js/jquery.js"></script>
+        <script type="text/javascript" src="js/vendors.min.js"></script>
+        <script type="text/javascript" src="js/main.js"></script>
+    </body>
+</html>

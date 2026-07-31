@@ -1,0 +1,493 @@
+﻿<!doctype html>
+<html class="no-js" lang="en">
+    <head>
+        <title>Atelier - The Multipurpose HTML5 Template</title>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="author" content="Atelier">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+        <meta name="description" content="Elevate your online presence with Atelier - a modern, versatile, multipurpose Bootstrap 5 responsive HTML5, SCSS template using highly creative 60+ ready demos.">
+        <!-- favicon icon -->
+        <link rel="shortcut icon" href="images/favicon.png">
+        <link rel="apple-touch-icon" href="images/apple-touch-icon-57x57.png">
+        <link rel="apple-touch-icon" sizes="72x72" href="images/apple-touch-icon-72x72.png">
+        <link rel="apple-touch-icon" sizes="114x114" href="images/apple-touch-icon-114x114.png">
+        <!-- google fonts preconnect -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <!-- style sheets and font icons  -->
+        <link rel="stylesheet" href="css/vendors.min.css" />
+        <link rel="stylesheet" href="css/icon.min.css" />
+        <link rel="stylesheet" href="css/style.css"/>
+        <link rel="stylesheet" href="css/responsive.css"/>
+        <link rel="stylesheet" href="demos/minimalistic-portfolio/minimalistic-portfolio.css" />
+    </head>
+    <body data-smooth-scroll="true" data-smooth-scroll-ease="0.08" data-mobile-nav-style="full-screen-menu" data-mobile-nav-bg-color="#2d2c2b" class="overflow-x-hidden bg-dark-gray">
+        <canvas id="noiseCanvas" class="noise" data-noise-color="#ffffff" data-noise-opacity="0.09" data-noise-density="1"></canvas>
+        <!-- start header -->
+        <header>
+            <!-- start navigation -->
+            <nav class="navbar navbar-expand-lg header-transparent bg-transparent header-dark disable-fixed border-bottom border-color-transparent-white-light" data-header-hover="dark">
+                <div class="container-fluid">
+                    <div class="col-auto col-lg-3 me-lg-0 me-auto">
+                        <a class="navbar-brand" href="demo-minimalistic-portfolio.html">
+                            <img src="images/demo-minimalistic-portfolio-white-logo.png" data-at2x="images/demo-minimalistic-portfolio-white-logo@2x.png" alt="" class="default-logo">
+                            <img src="images/demo-minimalistic-portfolio-white-logo.png" data-at2x="images/demo-minimalistic-portfolio-white-logo@2x.png" alt="" class="alt-logo">
+                            <img src="images/demo-minimalistic-portfolio-white-logo.png" data-at2x="images/demo-minimalistic-portfolio-white-logo@2x.png" alt="" class="mobile-logo"> 
+                        </a>
+                    </div>
+                    <div class="col-auto align-items-center d-none d-lg-flex">
+                        <p class="mb-0">A journey of creative energy.</p>
+                    </div>
+                    <div class="col-auto col-lg-3 text-end">
+                        <div class="header-icon">
+                            <span class="me-70px d-none d-md-inline-block">EST — 2018</span>
+                            <div class="header-push-button hamburger-push-button icon sm-pe-0">
+                                <div class="push-button"> 
+                                    <span></span>
+                                    <span></span>
+                                    <b class="push-button-text position-absolute top-4px left-minus-50px fw-400">Menu</b>
+                                </div> 
+                            </div> 
+                        </div>
+                    </div>
+                </div>
+            </nav>
+            <!-- end navigation -->
+            <!-- start hamburger menu -->
+            <div class="push-menu hamburger-nav hamburger-menu-simple header-dark bg-dark-gray">
+                <span class="close-menu text-dark-gray bg-white"><i class="fa-solid fa-xmark"></i></span>
+                <div class="container h-100">                    
+                    <div class="row align-items-center justify-content-center h-100">
+                        <div class="col-md-12 text-center">
+                            <a class="hamburger-logo" href="demo-minimalistic-portfolio.html">
+                                <img src="images/demo-minimalistic-portfolio-menu-white-logo.png" data-at2x="images/demo-minimalistic-portfolio-menu-white-logo@2x.png" alt="">
+                            </a>
+                        </div>
+                        <div class="col-xl-8 col-lg-7 col-md-6 d-none d-lg-inline-block">
+                            <span class="d-block mb-20px">&#10022; Established in 2018</span>
+                            <span class="fs-80 lg-fs-60 fw-400 w-85 lg-w-100 d-block">We are an award winning creative agency.</span>
+                        </div>
+                        <div class="col-xl-3 col-lg-4 offset-xl-1 col-md-5 text-center text-md-start">
+                            <div class="hamburger-menu menu-list-wrapper" data-scroll-options='{ "theme": "light" }'> 
+                                <ul class="menu-item-list p-0 text-center text-lg-start">
+                                    <li class="menu-item"><a href="demo-minimalistic-portfolio-about.html" class="nav-link">About</a></li>
+                                    <li class="menu-item"><a href="demo-minimalistic-portfolio-services.html" class="nav-link">Services</a></li>
+                                    <li class="menu-item"><a href="demo-minimalistic-portfolio-projects.html" class="nav-link">Projects</a></li>
+                                    <li class="menu-item"><a href="demo-minimalistic-portfolio-blog.html" class="nav-link">Blog</a></li>
+                                    <li class="menu-item"><a href="demo-minimalistic-portfolio-contact-us.html" class="nav-link">Contact</a></li>
+                                </ul> 
+                            </div> 
+                        </div>
+                        <div class="col-12 menu-text text-center pt-2 pb-2 order-3 d-none d-lg-inline-block"> 
+                            <div class="divider-style-03 divider-style-03-01 border-color-transparent-white-light mb-3"></div>
+                            <span class="fs-22 fw-300 d-inline-block align-middle mb-0">Let's build something great together</span>
+                            <div class="separator-line-1px d-inline-block align-middle ms-20px me-20px mt-5px w-50px bg-white"></div>
+                            <a href="mailto:info@yourdomain.com" class="fs-22 fw-300 d-inline-block align-middle">info@yourdomain.com</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- end hamburger menu -->
+        </header>
+        <!-- end header -->
+        <!-- start section -->
+        <section class="page-title-big-typography top-space-margin ps-65px pe-65px sm-pe-0 sm-ps-0 lg-pe-15px lg-ps-15px xxl-pe-45px xxl-ps-45px pb-50px position-relative">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-12">
+                        <h1 class="fs-180 sm-fs-100 md-fs-130 lg-fs-150 xl-fs-170 ls-minus-2px fw-400 sm-mb-15px" data-anime='{"translateY": [15, 0], "perspective": [1000,1000], "scale": [1.1, 1], "rotateX": [-50, 0], "opacity": [0,1], "duration": 800, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>Our expertise</h1>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- end section -->         
+        <!-- start section -->
+        <section class="ps-65px pe-65px sm-pe-0 sm-ps-0 lg-pe-15px lg-ps-15px xxl-pe-45px xxl-ps-45px pt-0">
+            <div class="container-fluid">
+                <div class="row" data-anime='{ "el": "childs", "translateY": [50, 0], "opacity": [0,1], "duration": 1200, "delay": 0, "staggervalue": 150, "easing": "easeOutQuad" }'>
+                    <div class="col-md-7 col-lg-5 col-xxl-4 md-mb-50px sm-mb-30px">
+                        <!-- start features box item -->
+                        <div class="icon-with-text-style-01">
+                            <div class="feature-box feature-box-left-icon-middle last-paragraph-no-margin">
+                                <div class="feature-box-icon me-25px xl-me-15px animation-rotation">
+                                    <span class="fs-120 fw-500">✱</span>
+                                </div>
+                                <div class="feature-box-content">
+                                    <span class="fs-18 d-flex align-items-center mb-5px fw-400">Let's build something together</span>
+                                    <p class="w-70 xl-w-90 lg-w-100">Whether you're launching a product or refining your identity, we offer design forward solutions that inspire.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- end features box item -->
+                    </div>
+                    <div class="col-lg-7">
+                        <h2 class="h3 fw-400 mb-0" data-anime='{ "el": "lines", "translateY": [30, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>Designing meaningful visual experiences that seamlessly connect bold ideas to real people across diverse digital and physical spaces worldwide.</h2>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- end section -->
+        <!-- start section -->
+        <section class="pt-0 position-relative overflow-hidden">
+            <div class="one-third-screen lg-h-550px sm-h-350px skrollr-parallax magic-cursor round-cursor mx-auto" data-bottom-top="width: 54%" data-center-top="width: 92%;" data-parallax-background-ratio="0.5" style="background-image: url('https://placehold.co/1760x1100')"></div>
+        </section>
+        <!-- end section -->
+        <!-- start section -->
+        <section class="ps-65px pe-65px sm-pe-0 sm-ps-0 lg-pe-15px lg-ps-15px xxl-pe-45px xxl-ps-45px pt-0">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-lg-11 col-xxl-9">
+                        <span class="fs-100 md-fs-70 lg-fs-80 xl-fs-90 fw-400 text-reveal-animation" data-text-reveal-color="#d9d9d9" data-text-highlight-color="#404040">Where strategy meets aesthetic thoughtfully digital creative presence.</span>
+                    </div>
+                </div>
+                <div class="row justify-content-end mt-15px lg-mt-30px" data-anime='{ "el": "childs", "translateX": [30, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>
+                    <div class="col-md-6 col-lg-5 col-xxl-4">
+                        <span class="fs-18 d-flex align-items-center mb-10px fw-400">&#10022; Focused solutions. Real results.</span>
+                        <p class="w-60 lg-w-100 xl-w-80 mb-0">Everything we do is intentional. From design to development, each service is crafted to bring clarity, style and purpose.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- end section -->
+        <!-- start section -->
+        <section class="ps-65px pe-65px sm-pe-0 sm-ps-0 lg-pe-15px lg-ps-15px xxl-pe-45px xxl-ps-45px pt-0">
+            <div class="container-fluid">
+                <div class="row row-cols-1 row-cols-lg-4 row-cols-sm-2 justify-content-center" data-anime='{ "el": "childs",  "translateY": [0, 0], "perspective": [1200, 1200], "scale": [1.05, 1], "rotateX": [50, 0], "opacity": [0,1], "duration":600, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>
+                    <!-- start features box item -->
+                    <div class="col icon-with-text-style-07 transition-inner-all md-mb-30px">
+                        <div class="feature-box border-drawing h-100 justify-content-start box-shadow-quadruple-large box-shadow-quadruple-large-hover text-start border border-color-transparent-white-light p-14 lg-p-11">
+                            <div class="feature-box-icon mb-30 sm-mb-20"> 
+                                <img src="images/demo-minimalistic-portfolio-services-icon-01.svg" class="h-65px lg-h-55px" alt="">
+                            </div>
+                            <div class="feature-box-content mt-30 lg-mt-20">
+                                <span class="fs-22 sm-fs-20 fw-400 d-inline-block mb-10px">Initial discovery</span>
+                                <p class="mb-0">Business goals and objectives, building a project with milestones, researching audiences, analyzing market.</p>
+                            </div>
+                            <span class="bottom-line bg-golden h-2px"></span>
+                        </div>
+                    </div>
+                    <!-- end features box item -->
+                    <!-- start features box item -->
+                    <div class="col icon-with-text-style-07 transition-inner-all md-mb-30px">
+                        <div class="feature-box border-drawing h-100 justify-content-start box-shadow-quadruple-large box-shadow-quadruple-large-hover text-start border border-color-transparent-white-light p-14 lg-p-11">
+                            <div class="feature-box-icon mb-30 sm-mb-20"> 
+                                <img src="images/demo-minimalistic-portfolio-services-icon-02.svg" class="h-65px lg-h-55px" alt="">
+                            </div>
+                            <div class="feature-box-content mt-30 lg-mt-20">
+                                <span class="fs-22 sm-fs-20 fw-400 d-inline-block mb-10px">Concept building</span>
+                                <p class="mb-0">Exploring design directions, refining based on feedback and reviewing with stakeholders to approve direction.</p>
+                            </div>
+                            <span class="bottom-line bg-heliotrope h-2px"></span>
+                        </div>
+                    </div>
+                    <!-- end features box item -->
+                    <!-- start features box item -->
+                    <div class="col icon-with-text-style-07 transition-inner-all xs-mb-30px">
+                        <div class="feature-box border-drawing h-100 justify-content-start box-shadow-quadruple-large box-shadow-quadruple-large-hover text-start border border-color-transparent-white-light p-14 lg-p-11">
+                            <div class="feature-box-icon mb-30 sm-mb-20"> 
+                                <img src="images/demo-minimalistic-portfolio-services-icon-03.svg" class="h-65px lg-h-55px" alt="">
+                            </div>
+                            <div class="feature-box-content mt-30 lg-mt-20">
+                                <span class="fs-22 sm-fs-20 fw-400 d-inline-block mb-10px">Design execution</span>
+                                <p class="mb-0">Designing mockups for pages, creating layouts for devices, developing a UI system and building prototypes for UX.</p>
+                            </div>
+                            <span class="bottom-line bg-jade h-2px"></span>
+                        </div>
+                    </div>
+                    <!-- end features box item -->
+                    <!-- start features box item -->
+                    <div class="col icon-with-text-style-07 transition-inner-all">
+                        <div class="feature-box border-drawing h-100 justify-content-start box-shadow-quadruple-large box-shadow-quadruple-large-hover text-start border border-color-transparent-white-light p-14 lg-p-11">
+                            <div class="feature-box-icon mb-30 sm-mb-20"> 
+                                <img src="images/demo-minimalistic-portfolio-services-icon-04.svg" class="h-65px lg-h-55px" alt="">
+                            </div>
+                            <div class="feature-box-content mt-30 lg-mt-20">
+                                <span class="fs-22 sm-fs-20 fw-400 d-inline-block mb-10px">Client approval & live</span>
+                                <p class="mb-0">Reviewing designs, applying feedback, making adjustments. Launching project and testing functionality.</p>
+                            </div>
+                            <span class="bottom-line bg-orange h-2px"></span>
+                        </div>
+                    </div>
+                    <!-- end features box item -->
+                </div>
+            </div>
+        </section>
+        <!-- end section -->
+        <!-- start section -->
+        <section class="ps-65px pe-65px sm-pe-0 sm-ps-0 lg-pe-15px lg-ps-15px xxl-pe-45px xxl-ps-45px overflow-hidden pt-0 pb-0">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-12">
+                        <span class="fs-350 xs-fs-90 md-fs-110 lg-fs-140 xl-fs-250 xxl-fs-275 fw-500 text-white-space-nowrap lg-text-white-space-normal d-block position-relative" data-bottom-top="transform: translate3d(1000px, 0px, 0px);" data-top-bottom="transform: translate3d(-1200px, 0px, 0px);">Creative solutions</span>
+                    </div>
+                </div>
+                <div class="row justify-content-end mb-5" data-anime='{ "el": "childs", "translateX": [30, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>
+                    <div class="col-md-6 col-lg-5 col-xxl-4 md-mt-20px">
+                        <span class="fs-18 d-flex align-items-center mb-10px fw-400">&#10022; Focused solutions. Real results.</span>
+                        <p class="w-60 lg-w-100 xl-w-80 mb-0">Everything we do is intentional. From design to development each service is crafted to bring clarity and purpose to your vision.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- end section -->
+        <!-- start section --> 
+        <section class="pt-0 ps-65px pe-65px sm-pe-0 sm-ps-0 lg-pe-15px lg-ps-15px xxl-pe-45px xxl-ps-45px">
+            <div class="container-fluid">
+                <!-- start stack card -->
+                <div class="stack-card cards" data-scale="false" data-top-space="105" data-top-space-first-item="0" data-top-padding="0">
+                    <div class="stack-item bg-dark-gray" data-index="0">
+                        <div class="row">
+                            <div class="col-12">
+                                <div class="d-flex justify-content-between border-bottom border-color-transparent-white-light pt-30px pb-30px mb-50px lg-mb-40px sm-mb-30px">
+                                    <h3 class="h4 mb-0 fw-400" data-anime='{ "translateX": [-30, 0], "opacity": [0,1], "duration": 600, "delay":0, "staggervalue": 300, "easing": "easeOutQuad" }'>Web design and development</h3>
+                                    <h3 class="h4 flex-shrink-0 ms-15px mb-0" data-anime='{ "translateX": [30, 0], "opacity": [0,1], "duration": 600, "delay":0, "staggervalue": 300, "easing": "easeOutQuad" }'>001</h3>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row mb-7">
+                            <div class="col-lg-7 col-xxl-6 md-mb-7 d-flex flex-column align-items-start">
+                                <div data-anime='{ "el": "childs", "translateX": [-30, 0], "opacity": [0,1], "duration": 600, "delay":0, "staggervalue": 300, "easing": "easeOutQuad" }'>
+                                    <p>Crafting modern, responsive websites that combine creativity, performance, and seamless user experience. We build visually engaging digital solutions tailored to elevate your brand and drive meaningful results. We create websites designed for performance, scalability and lasting visual impact.</p>
+                                </div>
+                                <div class="w-100 mt-auto">
+                                    <span class="fs-18 d-block mb-10px" data-anime='{ "translateX": [-30, 0], "opacity": [0,1], "duration": 600, "delay":0, "staggervalue": 300, "easing": "easeOutQuad" }'>Our comprehensive offerings include:</span>
+                                    <div class="row row-cols-1 row-cols-md-2">
+                                        <div class="col">
+                                            <ul class="p-0 m-0 list-style-02" data-anime='{ "el": "childs", "translateX": [-30, 0], "opacity": [0,1], "duration": 600, "delay":0, "staggervalue": 300, "easing": "easeOutQuad" }'>
+                                                <li class="align-items-center"><i class="feather icon-feather-plus me-10px"></i>e-Commerce website solutions</li>
+                                                <li class="align-items-center"><i class="feather icon-feather-plus fs-18 me-10px"></i>WordPress website development</li>
+                                                <li class="align-items-center"><i class="feather icon-feather-plus fs-18 me-10px"></i>Website maintenance support</li>
+                                            </ul>
+                                        </div>
+                                        <div class="col">
+                                            <ul class="p-0 m-0 list-style-02" data-anime='{ "el": "childs", "translateX": [-30, 0], "opacity": [0,1], "duration": 600, "delay":0, "staggervalue": 300, "easing": "easeOutQuad" }'>
+                                                <li class="align-items-center"><i class="feather icon-feather-plus me-10px"></i>Performance focused websites</li>
+                                                <li class="align-items-center"><i class="feather icon-feather-plus me-10px"></i>Modern frontend development</li>
+                                                <li class="align-items-center"><i class="feather icon-feather-plus me-10px"></i>Custom web development</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xxl-5 col-lg-5 offset-xxl-1" data-anime='{ "effect": "slide", "color": "#FF6036", "direction":"rl", "easing": "easeOutQuad", "delay":50}'>
+                                <img src="https://placehold.co/716x468" alt="" /> 
+                            </div>
+                        </div>
+                    </div>
+                    <div class="stack-item bg-dark-gray" data-index="0">
+                        <div class="row">
+                            <div class="col-12">
+                                <div class="d-flex justify-content-between border-bottom border-color-transparent-white-light pt-30px pb-30px mb-50px lg-mb-40px sm-mb-30px">
+                                    <h3 class="h4 mb-0 fw-400" data-anime='{ "translateX": [-30, 0], "opacity": [0,1], "duration": 600, "delay":0, "staggervalue": 300, "easing": "easeOutQuad" }'>Commercial brand photography</h3>
+                                    <h3 class="h4 flex-shrink-0 ms-15px mb-0" data-anime='{ "translateX": [30, 0], "opacity": [0,1], "duration": 600, "delay":0, "staggervalue": 300, "easing": "easeOutQuad" }'>002</h3>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row mb-7">
+                            <div class="col-lg-7 col-xxl-6 md-mb-7 d-flex flex-column align-items-start">
+                                <div data-anime='{ "el": "childs", "translateX": [-30, 0], "opacity": [0,1], "duration": 600, "delay":0, "staggervalue": 300, "easing": "easeOutQuad" }'>
+                                    <p>We capture high-quality visuals that reflect your brand’s personality and story. From product shoots to lifestyle imagery, every frame is crafted with precision, creativity, and purpose. We ensure each visual aligns seamlessly with your brand identity while capturing attention through thoughtful composition that resonates with your audience.</p>
+                                </div>
+                                <div class="w-100 mt-auto">
+                                    <span class="fs-18 d-block mb-10px" data-anime='{ "translateX": [-30, 0], "opacity": [0,1], "duration": 600, "delay":0, "staggervalue": 300, "easing": "easeOutQuad" }'>Our comprehensive offerings include:</span>
+                                    <div class="row row-cols-1 row-cols-md-2">
+                                        <div class="col">
+                                            <ul class="p-0 m-0 list-style-02" data-anime='{ "el": "childs", "translateX": [-30, 0], "opacity": [0,1], "duration": 600, "delay":0, "staggervalue": 300, "easing": "easeOutQuad" }'>
+                                                <li class="align-items-center"><i class="feather icon-feather-plus me-10px"></i>Creative product photography</li>
+                                                <li class="align-items-center"><i class="feather icon-feather-plus fs-18 me-10px"></i>Professional portrait photography</li>
+                                                <li class="align-items-center"><i class="feather icon-feather-plus fs-18 me-10px"></i>Architectural interior photography</li>
+                                            </ul>
+                                        </div>
+                                        <div class="col">
+                                            <ul class="p-0 m-0 list-style-02" data-anime='{ "el": "childs", "translateX": [-30, 0], "opacity": [0,1], "duration": 600, "delay":0, "staggervalue": 300, "easing": "easeOutQuad" }'>
+                                                <li class="align-items-center"><i class="feather icon-feather-plus me-10px"></i>Professional photo retouching</li>
+                                                <li class="align-items-center"><i class="feather icon-feather-plus me-10px"></i>High-end product shoots</li>
+                                                <li class="align-items-center"><i class="feather icon-feather-plus me-10px"></i>Modern commercial photography</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xxl-5 col-lg-5 offset-xxl-1" data-anime='{ "effect": "slide", "color": "#FF6036", "direction":"rl", "easing": "easeOutQuad", "delay":50}'>
+                                <img src="https://placehold.co/716x468" alt="" /> 
+                            </div>
+                        </div>
+                    </div>
+                    <div class="stack-item bg-dark-gray" data-index="0">
+                        <div class="row">
+                            <div class="col-12">
+                                <div class="d-flex justify-content-between border-bottom border-color-transparent-white-light pt-30px pb-30px mb-50px lg-mb-40px sm-mb-30px">
+                                    <h3 class="h4 mb-0 fw-400" data-anime='{ "translateX": [-30, 0], "opacity": [0,1], "duration": 600, "delay":0, "staggervalue": 300, "easing": "easeOutQuad" }'>Social media marketing</h3>
+                                    <h3 class="h4 flex-shrink-0 ms-15px mb-0" data-anime='{ "translateX": [30, 0], "opacity": [0,1], "duration": 600, "delay":0, "staggervalue": 300, "easing": "easeOutQuad" }'>003</h3>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row mb-7">
+                            <div class="col-lg-7 col-xxl-6 md-mb-7 d-flex flex-column align-items-start">
+                                <div data-anime='{ "el": "childs", "translateX": [-30, 0], "opacity": [0,1], "duration": 600, "delay":0, "staggervalue": 300, "easing": "easeOutQuad" }'>
+                                    <p>We create impactful social media strategies that grow your brand presence, increase engagement and connect with your audience through consistent, creative, and data-driven content. We analyze trends, audience behavior and platform insights to refine our approach and maximize performance, ensuring your brand stays relevant.</p>
+                                </div>
+                                <div class="w-100 mt-auto">
+                                    <span class="fs-18 d-block mb-10px" data-anime='{ "translateX": [-30, 0], "opacity": [0,1], "duration": 600, "delay":0, "staggervalue": 300, "easing": "easeOutQuad" }'>Our comprehensive offerings include:</span>
+                                    <div class="row row-cols-1 row-cols-md-2">
+                                        <div class="col">
+                                            <ul class="p-0 m-0 list-style-02" data-anime='{ "el": "childs", "translateX": [-30, 0], "opacity": [0,1], "duration": 600, "delay":0, "staggervalue": 300, "easing": "easeOutQuad" }'>
+                                                <li class="align-items-center"><i class="feather icon-feather-plus me-10px"></i>Instagram marketing campaigns</li>
+                                                <li class="align-items-center"><i class="feather icon-feather-plus fs-18 me-10px"></i>Facebook advertising solutions</li>
+                                                <li class="align-items-center"><i class="feather icon-feather-plus fs-18 me-10px"></i>Influencer marketing campaigns</li>
+                                            </ul>
+                                        </div>
+                                        <div class="col">
+                                            <ul class="p-0 m-0 list-style-02" data-anime='{ "el": "childs", "translateX": [-30, 0], "opacity": [0,1], "duration": 600, "delay":0, "staggervalue": 300, "easing": "easeOutQuad" }'>
+                                                <li class="align-items-center"><i class="feather icon-feather-plus me-10px"></i>Creative campaign management</li>
+                                                <li class="align-items-center"><i class="feather icon-feather-plus me-10px"></i>Community management services</li>
+                                                <li class="align-items-center"><i class="feather icon-feather-plus me-10px"></i>Performance marketing solutions</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xxl-5 col-lg-5 offset-xxl-1" data-anime='{ "effect": "slide", "color": "#FF6036", "direction":"rl", "easing": "easeOutQuad", "delay":50}'>
+                                <img src="https://placehold.co/716x468" alt="" /> 
+                            </div>
+                        </div>
+                    </div>
+                    <div class="stack-item bg-dark-gray" data-index="0">
+                        <div class="row">
+                            <div class="col-12">
+                                <div class="d-flex justify-content-between border-bottom border-color-transparent-white-light pt-30px pb-30px mb-50px lg-mb-40px sm-mb-30px">
+                                    <h3 class="h4 mb-0 fw-400" data-anime='{ "translateX": [-30, 0], "opacity": [0,1], "duration": 600, "delay":0, "staggervalue": 300, "easing": "easeOutQuad" }'>Brand communication design</h3>
+                                    <h3 class="h4 flex-shrink-0 ms-15px mb-0" data-anime='{ "translateX": [30, 0], "opacity": [0,1], "duration": 600, "delay":0, "staggervalue": 300, "easing": "easeOutQuad" }'>004</h3>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-7 col-xxl-6 md-mb-7 d-flex flex-column align-items-start">
+                                <div data-anime='{ "el": "childs", "translateX": [-30, 0], "opacity": [0,1], "duration": 600, "delay":0, "staggervalue": 300, "easing": "easeOutQuad" }'>
+                                    <p>We build strong, memorable brand identities that communicate your vision clearly. From logos to complete brand systems, we ensure consistency, recognition and long-term impact. We combine strategic thinking with creative execution to craft visuals and messaging that truly represent your brand's essence.</p>
+                                </div>
+                                <div class="w-100 mt-auto">
+                                    <span class="fs-18 d-block mb-10px" data-anime='{ "translateX": [-30, 0], "opacity": [0,1], "duration": 600, "delay":0, "staggervalue": 300, "easing": "easeOutQuad" }'>Our comprehensive offerings include:</span>
+                                    <div class="row row-cols-1 row-cols-md-2">
+                                        <div class="col">
+                                            <ul class="p-0 m-0 list-style-02" data-anime='{ "el": "childs", "translateX": [-30, 0], "opacity": [0,1], "duration": 600, "delay":0, "staggervalue": 300, "easing": "easeOutQuad" }'>
+                                                <li class="align-items-center"><i class="feather icon-feather-plus me-10px"></i>Visual communication strategy</li>
+                                                <li class="align-items-center"><i class="feather icon-feather-plus fs-18 me-10px"></i>Packaging communication design</li>
+                                                <li class="align-items-center"><i class="feather icon-feather-plus fs-18 me-10px"></i>Digital brand communication</li>
+                                            </ul>
+                                        </div>
+                                        <div class="col">
+                                            <ul class="p-0 m-0 list-style-02" data-anime='{ "el": "childs", "translateX": [-30, 0], "opacity": [0,1], "duration": 600, "delay":0, "staggervalue": 300, "easing": "easeOutQuad" }'>
+                                                <li class="align-items-center"><i class="feather icon-feather-plus me-10px"></i>Promotional campaign design</li>
+                                                <li class="align-items-center"><i class="feather icon-feather-plus me-10px"></i>Creative marketing materials</li>
+                                                <li class="align-items-center"><i class="feather icon-feather-plus me-10px"></i>Modern brand experiences</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xxl-5 col-lg-5 offset-xxl-1" data-anime='{ "effect": "slide", "color": "#FF6036", "direction":"rl", "easing": "easeOutQuad", "delay":50}'>
+                                <img src="https://placehold.co/716x468" alt="" /> 
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- end section -->
+        <!-- start section -->
+        <section class="ps-65px pe-65px sm-pe-0 sm-ps-0 lg-pe-15px lg-ps-15px xxl-pe-45px xxl-ps-45px overflow-hidden pt-0 pb-0">
+            <div class="container-fluid">
+                <div class="w-100 one-fourth-screen lg-h-650px md-h-550px d-flex flex-column justify-content-end ps-5 pe-5 pt-5 pb-6" data-parallax-background-ratio="0.5" style="background-image: url('https://placehold.co/1760x800')">
+                    <div class="row mb-30px">
+                        <div class="col-12">
+                            <span class="fs-350 xs-fs-90 md-fs-110 lg-fs-180 xl-fs-250 xxl-fs-275 fw-500 d-inline-block text-white-space-nowrap text-black opacity-8" data-bottom-top="transform: translate3d(-200px, 0px, 0px);" data-top-bottom="transform: translate3d(50px, 0px, 0px);">behind people</span>
+                        </div>
+                    </div>
+                    <div class="row justify-content-end" data-anime='{ "el": "childs", "translateX": [30, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>
+                        <div class="col-md-6 col-lg-5 col-xxl-4 md-mt-20px">
+                            <span class="fs-18 d-flex align-items-center mb-5px fw-400">&#10022; The people behind the ideas.</span>
+                            <p class="w-60 lg-w-100 xl-w-80 mb-0">Our team is a blend of designers, developers, strategists and storytellers each with a unique point of view.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- end section -->
+        <!-- start section -->
+        <section class="ps-65px pe-65px sm-pe-0 sm-ps-0 lg-pe-15px lg-ps-15px xxl-pe-45px xxl-ps-45px pt-7 pb-7 md-pt-50px md-pb-50px position-relative">
+            <span class="fs-500 fw-500 text-outline text-outline-color-white text-outline-width-2px position-absolute top-minus-70px left-150px lg-left-100px md-left-0px z-index-minus-1 ms-8 lg-ms-0 opacity-1" data-bottom-top="transform: rotate(-30deg)" data-top-bottom="transform:rotate(30deg)">✱</span>
+            <div class="container-fluid">
+                <div class="row justify-content-end">
+                    <div class="col-md-11 col-lg-9 col-xxl-7">
+                        <span class="fs-100 md-fs-70 lg-fs-80 xl-fs-90 fw-500 d-block mb-40px">Let's make something beautiful together?</span>
+                        <a href="demo-minimalistic-portfolio-contact-us.html" class="btn btn-medium btn-switch-text btn-transparent-white border-1 border-color-transparent-white-light">
+                            <span>
+                                <span class="btn-double-text" data-text="Start project">Start project</span>
+                                <span><i class="feather icon-feather-arrow-up-right"></i></span>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- end section -->
+        <!-- start footer -->
+        <footer class="footer-dark bg-black overflow-hidden ps-65px pe-65px xxl-pe-2 xxl-ps-2 sm-pe-0 sm-ps-0 pb-0">
+            <div class="container-fluid">                
+                <div class="row justify-content-center">
+                    <!-- start footer logo -->
+                    <div class="col-sm-6 col-md-4 col-lg-5 col-xl-3 col-xxl-2 sm-mb-30px">
+                        <a href="demo-minimalistic-portfolio.html" class="footer-logo d-inline-block mb-20px" aria-label="logo"><img src="images/demo-minimalistic-portfolio-white-logo.png" data-at2x="images/demo-minimalistic-portfolio-white-logo@2x.png" alt=""></a>
+                        <span class="d-block"><a class="hover-arrow-swipe d-inline-flex align-items-center mt-70px sm-mt-0" href="demo-minimalistic-portfolio-contact-us.html">Let's work together<span class="icon-wrap bottom-to-top"><i class="feather icon-feather-arrow-up-right ms-5px p-0 first icon"></i><i class="feather icon-feather-arrow-up-right ms-5px p-0 second icon"></i></span></a></span>
+                    </div>
+                    <!-- end footer logo -->
+                    <!-- start menu -->
+                    <div class="col-6 col-lg-2 col-xl-2 col-md-2 offset-xl-2 offset-xxl-3 order-3 order-md-2">
+                        <span class="fs-15 fw-500 text-uppercase d-block mb-10px">Quick links</span>
+                        <ul>
+                            <li><a href="demo-minimalistic-portfolio-about.html">About us</a></li>
+                            <li><a href="demo-minimalistic-portfolio-services.html">Services</a></li>
+                            <li><a href="demo-minimalistic-portfolio-projects.html">Projects</a></li>
+                            <li><a href="demo-minimalistic-portfolio-blog.html">Blog</a></li>
+                        </ul>
+                    </div>
+                    <!-- end menu -->
+                    <!-- start footer address -->
+                    <div class="col-6 col-lg-2 col-xl-2 col-md-2 order-last order-md-3">
+                        <span class="fs-15 fw-500 text-uppercase d-block mb-10px">Follow us</span>
+                        <ul>
+                            <li><a href="https://www.instagram.com/" target="_blank">Instagram</a></li>
+                            <li><a href="https://www.facebook.com/" target="_blank">Facebook</a></li>
+                            <li><a href="https://www.youtube.com/" target="_blank">YouTube</a></li>
+                            <li><a href="http://www.twitter.com" target="_blank">Twitter</a></li>
+                        </ul>
+                    </div>
+                    <!-- end footer address -->
+                    <!-- start footer menu -->
+                    <div class="col-sm-6 col-md-4 col-lg-3 col-xl-3 col-xxl-2 last-paragraph-no-margin sm-mb-30px order-2 order-md-last">
+                        <span class="fs-15 fw-500 text-uppercase d-block mb-10px">Contact</span>
+                        <p class="w-80 xxl-w-100 md-w-100 mb-10px">Level 5, Rosemont Creative NY 10245, United States</p>
+                        <div><a href="tel:15558421999">+1 (123) 456-7890</a></div>
+                        <div><a href="mailto:hello@quillvibeagency.com">hello@quillvibeagency.com</a></div>
+                    </div>
+                    <!-- end footer menu -->         
+                </div>
+                <div class="row mt-5 xs-mt-8 lg-mb-10px sm-mb-20px">
+                    <div class="col-12 text-center">
+                        <span class="fs-225 xs-fs-60 sm-fs-90 md-fs-110 lg-fs-130 xl-fs-150 xxl-fs-180 fw-500 text-white-space-nowrap">&copy;2026 Quill-vibe</span>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- end footer -->
+        <!-- start Atelier progressive blur -->
+        <div class="atelier-progressive-blur atelier-progressive-blur-bottom" blur-bottom="yes" style="--progressive-blur-height:15vh"></div>
+        <!-- end Atelier progressive blur -->
+        <!-- javascript libraries -->
+        <script type="text/javascript" src="js/jquery.js"></script>
+        <script type="text/javascript" src="js/vendors.min.js"></script>
+        <script type="text/javascript" src="js/main.js"></script>
+    </body>
+</html>
