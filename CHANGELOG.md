@@ -461,6 +461,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Improved Sticky footer layout.
 - Tightened Google map embed aspect ratio.
 - Cleaned up Dark header dropdown contrast.
+- Cleaned up Category page headers.
 
 ## [4.0.0] - 2026-08-12
 
