@@ -463,6 +463,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Cleaned up Dark header dropdown contrast.
 - Cleaned up Category page headers.
 - Hardened Rtl modal positions.
+- Tightened Nav link active states.
 
 ## [4.0.0] - 2026-08-12
 
