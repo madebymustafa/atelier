@@ -469,6 +469,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Optimized Client logo contrast.
 - Fixed Icon font alignment.
 - Fixed Selection colors.
+- Polished Portfolio caption overlays.
 
 ## [4.0.0] - 2026-08-12
 
