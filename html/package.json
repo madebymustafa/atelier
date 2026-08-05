@@ -1,6 +1,6 @@
 {
   "name": "atelier",
-  "version": "4.0.0",
+  "version": "4.1.0",
   "description": "The Multipurpose HTML5 Template",
   "main": "gulpfile.js",
   "scripts": {
