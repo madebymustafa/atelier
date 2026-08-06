@@ -470,6 +470,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Fixed Icon font alignment.
 - Fixed Selection colors.
 - Polished Portfolio caption overlays.
+- Bumped the theme version to 4.1.0.
+- Hardened Pagination hover states.
 
 ## [4.0.0] - 2026-08-12
 
