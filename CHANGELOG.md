@@ -473,6 +473,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Bumped the theme version to 4.1.0.
 - Hardened Pagination hover states.
 - Refined 404 page illustration.
+- Tightened Modal close button position.
 
 ## [4.0.0] - 2026-08-12
 
