@@ -480,6 +480,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Improved Responsive type scale.
 - Improved Blog meta separators.
 - Simplified Category page headers.
+- Updated Preloader animation timing.
 
 ## [4.0.0] - 2026-08-12
 
