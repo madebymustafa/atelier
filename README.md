@@ -17,7 +17,7 @@ A static HTML5 site comprising over 500 hand-authored pages: 62 industry demos (
 
 ## Features
 
-- 62 industry demo sites, each with multiple inner pages
+- 62 industry demo sites, plus RTL and responsive refinements, each with multiple inner pages
 - Blog system: standard, grid, masonry, metro, and post-type variants (audio, video, gallery, slider, quote)
 - Portfolio system: boxed, classic, clean, creative, elegant, and transform layouts with masonry and metro options
 - Single-project pages in five styles
