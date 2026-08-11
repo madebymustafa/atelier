@@ -478,6 +478,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Streamlined Rtl portfolio filters.
 - Updated Footer widget spacing.
 - Improved Responsive type scale.
+- Improved Blog meta separators.
 
 ## [4.0.0] - 2026-08-12
 
