@@ -1,0 +1,313 @@
+﻿<!doctype html>
+<html class="no-js" lang="en">
+    <head>
+        <!-- title -->
+        <title>Atelier - The Multipurpose HTML5 Template</title>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="author" content="Atelier">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+        <meta name="description" content="Elevate your online presence with Atelier - a modern, versatile, multipurpose Bootstrap 5 responsive HTML5, SCSS template using highly creative 60+ ready demos.">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+        <style>
+            html { font-size: 10px; }
+            body { font-family: "Inter", sans-serif; font-size: 18px; line-height: 28px; font-weight: 400; color: #17213d; padding: 0; margin: 0; -moz-osx-font-smoothing: grayscale; word-break: break-word; -webkit-font-smoothing: antialiased; }
+            * { box-sizing: border-box; }
+            a {color: #17213d;}
+            section { padding: 80px 0; }
+            .folder-tree { width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+            .pt-0 { padding-top: 0 !important; }
+            .pb-0 { padding-bottom: 0 !important; }
+            .container { width: min(100% - 40px, 1200px); margin: 0 auto; }
+            .hero-content { background-color: #0d1e3a; color: #fff; text-align: center; padding: 100px 0; }
+            .hero-content h1 { font-size: 10rem; line-height: 1; margin: 0; padding: 0; font-weight: 600; }
+            .hero-content h2 { font-size: 4rem; line-height: 1; margin-top: 30px; margin-bottom: 15px; font-weight: 500; }
+            .hero-content .hero-intro { width: 50%; margin: 0 auto; }
+            .btn { font-size: 20px; padding: 12px 25px; border-radius: 4px; border: 2px solid; display: inline-flex; text-decoration: none; }
+            .btn-secondary { background-color: #0f63e6; color: #fff; border-color: #0f63e6; }
+            .btn-primary { background-color: transparent; border-color: #fff; color: #fff; }
+            .hero-button { margin-top: 30px; }
+            .hero-button .btn { margin: 5px; }
+            .quick-links { background-color: #f0f4fd; }
+            .quick-links-container { display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; }
+            .quick-link-card { min-height: 215px; padding: 35px 25px; background: #fff; border: 1px solid #e8eaf0; border-radius: 8px; text-align: center; box-shadow: 0 4px 14px rgba(20, 35, 70, 0.08); }
+            .quick-link-icon { width: 80px; height: 80px; margin: 0 auto 14px; display: flex; align-items: center; justify-content: center; border-radius: 50%; background-color: #f7f7f7; }
+            .quick-link-icon svg { stroke: #1464e8; width: 38px; height: 38px; fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+            .quick-link-card h3 { margin: 0 0 10px; color: #0d1e3a; font-size: 22px; line-height: 1.3; font-weight: 600; }
+            .quick-link-card p { max-width: 80%; margin: 0 auto; }
+            .quick-link-card .btn {margin-top: 25px}
+            .demo-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px 10px; }
+            .demo-item { min-height: 38px; padding: 15px 10px; display: flex; align-items: center; justify-content: center; border: 1px solid #dfe3e8; border-radius: 6px; background: #fff; font-weight: 500; text-align: center; text-decoration: none; }
+            .section-heading { margin-bottom: 35px; text-align: center; }
+            .section-heading h2 { margin: 0; color: #0d1e3a; font-size: 4.5rem; line-height: 1.4; font-weight: 600; }
+            .main-features { background-color: #f0f4fd; }
+            .features-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 50px 50px; padding: 0; list-style: none; }
+            .features-list span { display: block; border-bottom: 1px solid rgba(0, 0, 0, .1); padding: 10px 0; }
+            @media (min-width: 575px) {
+                .features-list span:last-child { padding-bottom: 0; border-bottom: none }
+            }
+            .documentation {background: #ffffff}
+            .site-footer { width: 100%; padding: 10px 20px; background: #0d1b38; }
+            .site-footer a { color: #fff; text-decoration: none; }
+            .site-footer-content { min-height: 25px; display: flex; align-items: center; justify-content: center; gap: 20px; color: #fff; font-size: 14px; line-height: 1.5; font-weight: 400; text-align: center; }
+            .footer-heart { line-height: 1; margin-top: 5px; }
+            .footer-heart svg { width: 25px; }
+            @media (max-width: 1199px) {
+                .hero-content .hero-intro { width: 65%; }
+            }
+            @media (max-width: 991px) {
+                section { padding: 60px 0; }
+                .hero-content .hero-intro { width: 85%; }
+                .demo-grid { grid-template-columns: repeat(3, 1fr); }
+                .quick-link-card p { max-width:100%; }
+            }
+            @media (max-width: 575px) {
+                section { padding: 50px 0; }
+                .hero-content .hero-intro { width: 100%; }
+                .quick-links-container { grid-template-columns: repeat(1, 1fr); }
+                .section-heading h2 { font-size: 3.5rem; }
+                .demo-grid { grid-template-columns: repeat(2, 1fr); }
+                .features-list { grid-template-columns: repeat(1, 1fr); gap:0px; }
+            }
+        </style>
+    </head>
+    <body>
+        <section class="hero-content">
+            <div class="container">
+                <h1>Atelier</h1>
+                <span>Thank you for purchasing Atelier.</span>
+                <h2>Welcome to Atelier</h2>
+                <p class="hero-intro">Atelier is a premium multipurpose HTML5 template featuring modern design, clean code, responsive layouts and flexible customization for agencies, businesses, startups and creative professionals.</p>
+                <div class="hero-button">
+                    <a class="btn btn-secondary" href="https://index.html" target="_blank">Open documentation</a>
+                    <a class="btn btn-primary" href="https://html/index.html" target="_blank">Live preview</a>
+                </div>
+            </div>
+        </section>
+        <section class="quick-links">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Package contents</h2>
+                    <span></span>
+                </div>
+                <div class="quick-links-container">
+                    <!-- Card 1 -->
+                    <div class="quick-link-card">
+                        <div class="quick-link-icon icon-blue">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M3 6a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6z"/>
+                            </svg>
+                        </div>
+                        <h3>HTML Template</h3>
+                        <p>All website demos, HTML pages, assets, CSS, JS files and Gulp configuration.</p>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="quick-link-card">
+                        <div class="quick-link-icon icon-green">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M6 3h9l4 4v14H6z"/>
+                            <path d="M14 3v5h5"/>
+                            <path d="M9 12h6"/>
+                            <path d="M9 16h6"/>
+                            </svg>
+                        </div>
+                        <h3>Documentation</h3>
+                        <p>Detailed documentation to help you install, setupand customize Atelier easily.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="demo-section">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>60+ website demos</h2>
+                    <span></span>
+                </div>
+                <div class="demo-grid">
+                    <a href="html/demo-corporate.html" target="_blank" class="demo-item">Corporate</a>
+                    <a href="html/demo-minimalistic-portfolio.html" target="_blank" class="demo-item">Minimalistic portfolio</a>
+                    <a href="html/demo-restaurant.html" target="_blank" class="demo-item">Restaurant</a>
+                    <a href="html/demo-branding-agency.html" target="_blank" class="demo-item">Branding agency</a>
+                    <a href="html/demo-elearning.html" target="_blank" class="demo-item">eLearning</a>
+                    <a href="html/demo-interior-design.html" target="_blank" class="demo-item">Interior design</a>
+
+                    <a href="html/demo-it-business.html" target="_blank" class="demo-item">IT Business</a>
+                    <a href="html/demo-data-analysis.html" target="_blank" class="demo-item">Data analysis</a>
+                    <a href="html/demo-hotel-and-resort.html" target="_blank" class="demo-item">Hotel resort</a>
+                    <a href="html/demo-blocks-portfolio.html" target="_blank" class="demo-item">Blocks portfolio</a>
+                    <a href="html/demo-scattered-portfolio.html" target="_blank" class="demo-item">Scattered portfolio</a>
+                    <a href="html/demo-beauty-salon.html" target="_blank" class="demo-item">Beauty salon</a>
+
+                    <a href="html/demo-product-showcase.html" target="_blank" class="demo-item">Product showcase</a>
+                    <a href="html/demo-medical.html" target="_blank" class="demo-item">Medical</a>
+                    <a href="html/demo-marketing.html" target="_blank" class="demo-item">Marketing</a>
+                    <a href="html/demo-gym-and-fitness.html" target="_blank" class="demo-item">Gym & fitness</a>
+                    <a href="html/demo-design-agency.html" target="_blank" class="demo-item">Design agency</a>
+                    <a href="html/demo-accounting.html" target="_blank" class="demo-item">Accounting</a>
+
+                    <a href="html/demo-fashion-store.html" target="_blank" class="demo-item">Fashion store</a>
+                    <a href="html/demo-interactive-portfolio.html" target="_blank" class="demo-item">Interactive portfolio</a>
+                    <a href="html/demo-yoga-and-meditation.html" target="_blank" class="demo-item">Yoga & meditation</a>
+                    <a href="html/demo-travel-agency.html" target="_blank" class="demo-item">Travel agency</a>
+                    <a href="html/demo-photography.html" target="_blank" class="demo-item">Photography</a>
+                    <a href="html/demo-ebook.html" target="_blank" class="demo-item">eBook</a>
+
+                    <a href="html/demo-conference.html" target="_blank" class="demo-item">Conference</a>
+                    <a href="html/demo-freelancer.html" target="_blank" class="demo-item">Freelancer</a>
+                    <a href="html/demo-lawyer.html" target="_blank" class="demo-item">Lawyer</a>
+                    <a href="html/demo-blogger.html" target="_blank" class="demo-item">Blogger</a>
+                    <a href="html/demo-business.html" target="_blank" class="demo-item">Business</a>
+                    <a href="html/demo-horizontal-portfolio.html" target="_blank" class="demo-item">Horizontal portfolio</a>
+
+                    <a href="html/demo-finance.html" target="_blank" class="demo-item">Finance</a>
+                    <a href="html/demo-decor-store.html" target="_blank" class="demo-item">Decor store</a>
+                    <a href="html/demo-wedding-invitation.html" target="_blank" class="demo-item">Wedding invitation</a>
+                    <a href="html/demo-vertical-portfolio.html" target="_blank" class="demo-item">Vertical portfolio</a>
+                    <a href="html/demo-pizza-parlor.html" target="_blank" class="demo-item">Pizza parlor</a>
+                    <a href="html/demo-music-onepage.html" target="_blank" class="demo-item">Music</a>
+
+                    <a href="html/demo-magazine.html" target="_blank" class="demo-item">Magazine</a>
+                    <a href="html/demo-charity.html" target="_blank" class="demo-item">Charity</a>
+                    <a href="html/demo-hosting.html" target="_blank" class="demo-item">Hosting</a>
+                    <a href="html/demo-jewellery-store.html" target="_blank" class="demo-item">Jewellery</a>
+                    <a href="html/demo-architecture.html" target="_blank" class="demo-item">Architecture</a>
+                    <a href="html/demo-minimal-portfolio.html" target="_blank" class="demo-item">Minimal portfolio</a>
+
+                    <a href="html/demo-digital-agency.html" target="_blank" class="demo-item">Digital agency</a>
+                    <a href="html/demo-consulting.html" target="_blank" class="demo-item">Consulting</a>
+                    <a href="html/demo-application.html" target="_blank" class="demo-item">Application</a>
+                    <a href="html/demo-real-estate.html" target="_blank" class="demo-item">Real estate</a>
+                    <a href="html/demo-seo-agency.html" target="_blank" class="demo-item">SEO agency</a>
+                    <a href="html/demo-spa-salon.html" target="_blank" class="demo-item">Spa salon</a>
+
+                    <a href="html/demo-green-energy.html" target="_blank" class="demo-item">Green energy</a>
+                    <a href="html/demo-logistics.html" target="_blank" class="demo-item">Logistics</a>
+                    <a href="html/demo-elder-care.html" target="_blank" class="demo-item">Elder care</a>
+                    <a href="html/demo-cryptocurrency.html" target="_blank" class="demo-item">Cryptocurrency</a>
+                    <a href="html/demo-web-agency.html" target="_blank" class="demo-item">Web agency</a>
+                    <a href="html/demo-barber.html" target="_blank" class="demo-item">Barber</a>
+
+                    <a href="html/demo-startup.html" target="_blank" class="demo-item">Startup</a>
+                    <a href="html/demo-recruitment.html" target="_blank" class="demo-item">Recruitment</a>
+                    <a href="html/demo-branding-studio.html" target="_blank" class="demo-item">Branding studio</a>
+                    <a href="html/demo-modern-business.html" target="_blank" class="demo-item">Modern business</a>
+                    <a href="html/demo-clothing-store.html" target="_blank" class="demo-item">Clothing store</a>
+                    <a href="html/demo-marketing-strategy.html" target="_blank" class="demo-item">Marketing strategy</a>
+                </div>
+            </div>
+        </section>
+        <section class="main-features">            
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Core features</h2>
+                    <span></span>
+                </div>
+                <div class="features-list">
+                    <div class="list-box">
+                        <span>60+ Ready-Made websites</span>
+                        <span>620+ Creative page kits</span>
+                        <span>1600+ Design sections</span>
+                        <span>330+ Creative components</span>
+                        <span>Next-Gen Bootstrap 5</span>
+                        <span>Pixel-perfect responsive UI</span>
+                        <span>Ultra-flexible layout system</span>
+                        <span>Advanced navigation experience</span>
+                        <span>Smart mega menu system</span>
+                        <span>Mobile-first menu options</span>
+                    </div>
+                    <div class="list-box">
+                        <span>Creative header collection</span>
+                        <span>Dynamic hero experiences</span>
+                        <span>Signature footer layouts</span>
+                        <span>Immersive portfolio showcase</span>
+                        <span>Creative portfolio interactions</span>
+                        <span>Next-level blog experiences</span>
+                        <span>Engaging content layouts</span>
+                        <span>Slider revolution jQuery library</span>
+                        <span>Powerful shop experience</span>
+                        <span>Fluid slider experiences</span>    
+                    </div>
+                    <div class="list-box">
+                        <span>Interactive motion effects</span>
+                        <span>Immersive parallax experiences</span>
+                        <span>Dynamic scrolling interactions</span>
+                        <span>Advanced typography collection</span>
+                        <span>Extensive icon collection</span>
+                        <span>Seamless video integration</span>
+                        <span>Built-in RTL experience</span>
+                        <span>Developer-friendly codebase</span>
+                        <span>Lifetime feature enhancements</span>
+                        <span>Expert priority support</span>
+                    </div>                    
+                </div>
+            </div>
+        </section>
+        <section class="quick-links documentation">
+            <div class="container">
+                <div class="quick-links-container">
+                    <!-- Card 1 -->
+                    <div class="quick-link-card">
+                        <h3>Need Assistance?</h3>
+                        <p>If you have any questions regarding installation, customization or usage, we're happy to help.</p>
+                        <a class="btn btn-secondary" href="mailto:support@Atelier.com">Email support</a>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="quick-link-card">
+                        <h3>Documentation</h3>
+                        <p>Detailed documentation to help you install, setup and customize Atelier easily.</p>
+                        <a class="btn btn-secondary" href="https://index.html" target="_blank">Open documentation</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="main-features">            
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Folder structure</h2>
+                    <span></span>
+                </div>
+                <div>
+                    <pre class="folder-tree">
+                    <span class="folder-name">Atelier/</span>
+                    ├── start-here.html
+                    ├── <span class="folder-name">html/</span>
+                    │   ├── <span class="folder-name">css/</span>
+                    │   ├── <span class="folder-name">demos/</span>
+                    │   ├── <span class="folder-name">email-templates/</span>
+                    │   ├── <span class="folder-name">fonts/</span>
+                    │   ├── <span class="folder-name">images/</span>
+                    │   ├── <span class="folder-name">js/</span>
+                    │   ├── <span class="folder-name">revolution/</span>
+                    │   ├── <span class="folder-name">rtl-css/</span>
+                    │   ├── <span class="folder-name">sass/</span>
+                    │   ├── <span class="folder-name">video/</span>
+                    │   ├── gulpfile.js
+                    │   ├── package.json
+                    │   └── *.html <span class="comment">(All demo files)</span>
+                    └── <span class="folder-name">documentation/</span>
+                        └── index.html
+                    </pre>
+                </div>
+            </div>
+        </section>
+        <footer class="site-footer">
+            <div class="site-footer-content">
+                <span>Thank you for choosing Atelier!</span>
+                <span class="footer-heart" aria-hidden="true">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#ff2d35" aria-hidden="true">
+                    <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5
+                          C2 5.42 4.42 3 7.5 3
+                          C9.24 3 10.91 3.81 12 5.09
+                          C13.09 3.81 14.76 3 16.5 3
+                          C19.58 3 22 5.42 22 8.5
+                          C22 12.28 18.6 15.36 13.45 20.04
+                          L12 21.35z"/>
+                    </svg>
+                </span>
+                <span>Made with passion by <a target="_blank" href="">Atelier</a></span>
+            </div>
+        </footer>
+    </body>
+</html>
